@@ -1,42 +1,65 @@
 # Steps of the career path shown on the About page (_includes/career-timeline.html).
 # Steps follow each other without dates: only durations are shown.
 #
+#   marker:    the named milestone that opens the step (icon: degree | flag), en / fr
 #   duration:  en / fr, shown first
 #   role:      en / fr, the job title
 #   contract:  en / fr, shown small
-#   degree:    optional, en / fr: a degree obtained just before this step
 #   current:   true for the position held today
-#   milestones: certifications earned during the step (name, year),
-#               or being prepared (pending: true)
+#   goals:     what the certifications of the step were for: a label (en / fr)
+#              and the certifications that prove it (name, year);
+#              pending: true for the ones being prepared
 
-- duration: { en: 2 years, fr: 2 ans }
-  role: { en: IT and security technician, fr: Technicien informatique et sécurité }
+- marker: { icon: degree, en: Bachelor's degree, fr: Licence }
+  duration: { en: 2 years, fr: 2 ans }
+  role: { en: IT technician, fr: Technicien informatique }
   contract: { en: Permanent, fr: CDI }
-  degree: { en: Bachelor's degree in biomedical engineering, fr: Licence en ingénierie biomédicale }
 
-- duration: { en: 2 years, fr: 2 ans }
+- marker: { icon: flag, en: Move into cybersecurity, fr: Entrée en cybersécurité }
+  duration: { en: 2 years, fr: 2 ans }
   role: { en: Assistant CISO, fr: Assistant RSSI }
   contract: { en: Work-study, fr: Alternance }
-  milestones:
-    - { name: CompTIA Security+, year: 2023 }
-    - { name: ISC2 CC, year: 2023 }
-    - { name: CompTIA PenTest+, year: 2024 }
-    - { name: CompTIA CNVP, year: 2024 }
+  goals:
+    - en: Security fundamentals
+      fr: Fondamentaux de la sécurité
+      items:
+        - { name: CompTIA Security+, year: 2023 }
+        - { name: ISC2 CC, year: 2023 }
+    - en: First steps in offensive security
+      fr: Premiers pas en sécurité offensive
+      items:
+        - { name: CompTIA PenTest+, year: 2024 }
+        - { name: CompTIA CNVP, year: 2024 }
 
-- duration: { en: 1 year, fr: 1 an }
+- marker: { icon: degree, en: Engineering degree in computer science, fr: Diplôme d'ingénieur informatique }
+  duration: { en: 1 year, fr: 1 an }
   role: { en: Cybersecurity project manager, fr: Chef de projet cybersécurité }
   contract: { en: Fixed-term, fr: CDD }
-  degree: { en: Engineering degree, fr: Diplôme d'ingénieur }
-  milestones:
-    - { name: ISO/IEC 27001 Implementer, year: 2025 }
-    - { name: OSCP, year: 2026 }
-    - { name: OSCP+, year: 2026 }
+  goals:
+    - en: Security governance
+      fr: Gouvernance de la sécurité
+      items:
+        - { name: ISO/IEC 27001 Implementer, year: 2025 }
+    - en: Penetration testing
+      fr: Tests d'intrusion
+      items:
+        - { name: OSCP, year: 2026 }
+        - { name: OSCP+, year: 2026 }
 
-- duration: { en: Since October 2026, fr: Depuis octobre 2026 }
+- marker: { icon: flag, en: Move into consulting, fr: Passage au conseil }
+  duration: { en: Since October 2026, fr: Depuis octobre 2026 }
   role: { en: Pentest and GRC consultant, fr: Consultant pentest et GRC }
   contract: { en: Permanent, fr: CDI }
   current: true
-  milestones:
-    - { name: COAE, pending: true }
-    - { name: CRTO, pending: true }
-    - { name: ISO/IEC 42001, pending: true }
+  goals:
+    - en: "Next: AI security"
+      fr: "Cap : sécurité de l'IA"
+      pending: true
+      items:
+        - { name: COAE }
+        - { name: ISO/IEC 42001 }
+    - en: "Next: red team"
+      fr: "Cap : red team"
+      pending: true
+      items:
+        - { name: CRTO }

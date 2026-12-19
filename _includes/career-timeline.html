@@ -1,6 +1,7 @@
 {% comment %}
   Career path for the About tab, from _data/career.yml: one step per position,
-  linked by a line, with degrees between the steps and certifications as milestones.
+  linked by a line. Each step opens with a named milestone (degree or turning point)
+  and groups its certifications under the goal they served.
   Plain HTML and CSS: a row on wide screens, a column on small ones.
   The output is put on one line: indented HTML would be read as a code block by Markdown.
 {% endcomment %}
@@ -10,20 +11,21 @@
 <ol class="career-steps">
   {% for step in site.data.career %}
     <li class="career-step{% if step.current %} career-current{% endif %}">
-      <span class="career-degree">{% if step.degree %}<i class="fas fa-graduation-cap" aria-hidden="true"></i>{{ step.degree[lang] | default: step.degree.en }}{% endif %}</span>
-      <span class="career-track" aria-hidden="true"><span class="career-dot"></span></span>
+      <span class="career-marker">{{ step.marker[lang] | default: step.marker.en }}</span>
+      <span class="career-track" aria-hidden="true"><span class="career-dot"><i class="fas {% if step.marker.icon == 'degree' %}fa-graduation-cap{% else %}fa-flag{% endif %}"></i></span></span>
       <div class="career-card">
         <span class="career-duration">{{ step.duration[lang] | default: step.duration.en }}</span>
         <span class="career-role">{{ step.role[lang] | default: step.role.en }}</span>
         <span class="career-contract">{{ step.contract[lang] | default: step.contract.en }}</span>
-        {% if step.milestones %}
-          <ul class="career-milestones">
-            {% for m in step.milestones %}
-              <li{% if m.pending %} class="career-pending"{% endif %}>{{ m.name }}{% if m.year %}<span>{{ m.year }}</span>{% endif %}</li>
-            {% endfor %}
-            {% if step.current %}<li class="career-pending-note">{{ t.career_pending }}</li>{% endif %}
-          </ul>
-        {% endif %}
+        {% for goal in step.goals %}
+          <div class="career-goal{% if goal.pending %} career-pending{% endif %}">
+            <span class="career-goal-label">{{ goal[lang] | default: goal.en }}</span>
+            <span class="career-goal-certs">
+              {% for m in goal.items %}<span class="career-cert">{{ m.name }}{% if m.year %} <small>{{ m.year }}</small>{% endif %}</span>{% endfor %}
+            </span>
+            {% if goal.pending %}<span class="career-pending-note">{{ t.career_pending }}</span>{% endif %}
+          </div>
+        {% endfor %}
       </div>
     </li>
   {% endfor %}
