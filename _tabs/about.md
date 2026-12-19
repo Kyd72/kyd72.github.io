@@ -5,9 +5,22 @@ icon: fas fa-info-circle
 order: 6
 ---
 
-I'm **Francky Accrombessi**, a cybersecurity engineer and pentester based in Toulouse, France.
+I'm **Francky Accrombessi**, a cybersecurity engineer based in Toulouse, France.
 
-I work on both sides of security. On the offensive side, I run penetration tests on web applications, APIs, mobile apps, networks and Active Directory. On the governance side, I have run risk assessments with EBIOS Risk Manager, worked on an ISO 27001 information security management system, and built NIS 2 compliance roadmaps, mostly in healthcare. Knowing both helps me turn a finding into a fix that an organization can actually prioritize.
+My profile covers both sides of the job. I know how to attack a system to show where it breaks, and I know how to build the framework that lets an organization fix it in the right order. Today I apply both to one subject: **the security of artificial intelligence**.
+
+## What I do
+
+**Offensive security.** Penetration tests on web applications, APIs, mobile apps, networks and Active Directory. OSCP and OSCP+ certified.
+
+**Governance, risk and compliance.** Risk assessments with EBIOS Risk Manager, ISO 27001 information security management, NIS 2 compliance roadmaps, mostly in healthcare. ISO/IEC 27001 Implementer certified.
+
+**AI security.** This is my specialization, along two lines:
+
+- *Technical audit*: assessing what an AI-based system can really do, leak, or be tricked into doing. I have audited AI systems, and I build tmd5-0, a pentest orchestrator where the model drives the tools but never sees client data. I am a verified professional in Anthropic's Cyber Verification Program.
+- *Governance*: framing the use of AI in an organization with the same tools as the rest of security (risk analysis, rules, evidence). I am preparing the ISO/IEC 42001 Implementer certification.
+
+Having both profiles lets me turn a vulnerability into a decision that management can take.
 
 ## What you will find here
 
@@ -18,8 +31,6 @@ I work on both sides of security. On the offensive side, I run penetration tests
 ## Certifications
 
 {% include certifications.html %}
-
-I am also a verified professional in Anthropic's Cyber Verification Program.
 
 ## Contact
 

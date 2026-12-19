@@ -51,6 +51,10 @@
   status: held
   image: /assets/img/certs/iso-27001-implementer.png
 
+- short: ISO 42001
+  name: ISO/IEC 42001 Implementer
+  status: in_progress
+
 - short: CRTO
   name: Certified Red Team Operator
   issuer: Zero-Point Security

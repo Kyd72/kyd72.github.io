@@ -6,9 +6,22 @@ icon: fas fa-info-circle
 order: 6
 ---
 
-Je suis **Francky Accrombessi**, ingénieur cybersécurité et pentester à Toulouse.
+Je suis **Francky Accrombessi**, ingénieur cybersécurité à Toulouse.
 
-Je travaille des deux côtés de la sécurité. Côté offensif, je réalise des tests d'intrusion sur des applications web, des API, des applications mobiles, des réseaux et Active Directory. Côté gouvernance, j'ai mené des analyses de risques avec EBIOS Risk Manager, travaillé sur un système de management de la sécurité ISO 27001 et construit des feuilles de route de conformité NIS 2, surtout dans la santé. Connaître les deux m'aide à transformer une vulnérabilité en correction qu'une organisation peut réellement prioriser.
+Mon profil couvre les deux versants du métier. Je sais attaquer un système pour en montrer les failles, et je sais construire le cadre qui permet à une organisation de les corriger dans le bon ordre. Aujourd'hui, je mets ces deux compétences au service d'un même sujet : **la sécurité de l'intelligence artificielle**.
+
+## Ce que je fais
+
+**Sécurité offensive.** Tests d'intrusion sur des applications web, des API, des applications mobiles, des réseaux et Active Directory. Certifié OSCP et OSCP+.
+
+**Gouvernance, risques et conformité.** Analyses de risques avec EBIOS Risk Manager, système de management de la sécurité ISO 27001, feuilles de route de conformité NIS 2, surtout dans la santé. Certifié ISO/IEC 27001 Implementer.
+
+**Sécurité de l'IA.** C'est ma spécialisation, sur deux axes :
+
+- *Audit technique* : évaluer ce qu'un système à base d'IA peut réellement faire, laisser fuiter ou se laisser détourner à faire. J'ai déjà audité des systèmes d'IA, et je construis tmd5-0, un orchestrateur de pentest où le modèle pilote les outils sans jamais voir les données du client. Je suis un professionnel vérifié du Cyber Verification Program d'Anthropic.
+- *Gouvernance* : encadrer l'usage de l'IA dans une organisation avec les mêmes outils que pour le reste de la sécurité (analyse de risques, règles, preuves). Je prépare la certification ISO/IEC 42001 Implementer.
+
+Avoir les deux profils me permet de transformer une vulnérabilité en une décision qu'une direction peut prendre.
 
 ## Ce que vous trouverez ici
 
@@ -19,8 +32,6 @@ Je travaille des deux côtés de la sécurité. Côté offensif, je réalise des
 ## Certifications
 
 {% include certifications.html %}
-
-Je suis aussi un professionnel vérifié du Cyber Verification Program d'Anthropic.
 
 ## Contact
 

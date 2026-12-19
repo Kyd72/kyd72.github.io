@@ -1,14 +1,14 @@
 # Text of the site that changes with the language
 # (used by _includes/sidebar.html, certifications.html and oscp-topics.html).
 en:
-  tagline: Offensive security, AI-assisted pentesting and the tools I build
+  tagline: Offensive security, governance and AI security
   switch_label: Lire en français
   certs_label: Certifications held
   cert_in_progress: In progress
   cert_verify: Verify
   oscp_soon: Coming soon
 fr:
-  tagline: Sécurité offensive, pentest assisté par IA et les outils que je développe
+  tagline: Sécurité offensive, gouvernance et sécurité de l'IA
   switch_label: Read in English
   certs_label: Certifications détenues
   cert_in_progress: En cours

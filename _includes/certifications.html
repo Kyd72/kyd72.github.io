@@ -13,7 +13,7 @@
         <span class="cert-badge cert-tile" aria-hidden="true">{{ cert.short }}</span>
       {% endif %}
       <span class="cert-name">{{ cert.name }}</span>
-      <span class="cert-issuer">{{ cert.issuer }}</span>
+      {% if cert.issuer %}<span class="cert-issuer">{{ cert.issuer }}</span>{% endif %}
       {% if cert.status == 'in_progress' %}
         <span class="cert-status">{{ t.cert_in_progress }}</span>
       {% elsif cert.url %}
