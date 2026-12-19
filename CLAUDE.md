@@ -12,6 +12,7 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - English is the default language, served at the root. French is served under `/fr/`.
 - Every page and post exists as two files with the same `permalink` and a different `lang` (`en` or `fr`). A page with no French file falls back to English.
 - Posts: the English file gets its URL from its file name; the French file sets `permalink:` to that same URL.
+- Categories and tags: use the same names (in English) in both language versions of a post. The language switch links each category and tag page to its counterpart, and the build fails if that page does not exist.
 - Tabs: `_tabs/<name>.md` (English) and `_tabs/<name>-fr.md` (French, with `permalink: /<name>/` and a French `title`).
 - Interface strings: `_data/locales/fr.yml` (copied from the theme's `fr-FR.yml`), plus `_data/site_text.yml` for the tagline.
 - `_includes/lang.html`, `_includes/sidebar.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline and a language switch: re-copy it when upgrading the theme.

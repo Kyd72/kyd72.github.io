@@ -3,8 +3,8 @@ lang: fr
 title: "tmd5-0 : le modèle ne voit jamais vos données"
 permalink: /posts/tmd5-0-the-model-never-sees-your-data/
 date: 2026-12-19 09:00:00 +0100
-categories: [tmd5-0, Conception]
-tags: [ia, pentest, mcp, confidentialité, sécurité-des-llm]
+categories: [tmd5-0, Design]
+tags: [ai, pentest, mcp, privacy, llm-security]
 description: Pourquoi j'ai construit un orchestrateur de pentest où le modèle d'IA pilote les outils mais ne voit que des jetons, jamais les vraies adresses IP, les noms d'hôtes ni les identifiants.
 pin: true
 ---
