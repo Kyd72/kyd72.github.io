@@ -4,7 +4,8 @@
 #   short:   label used in the sidebar and as the fallback tile
 #   name:    full name, shown on the About page
 #   issuer:  organization that delivers the certification
-#   status:  held | in_progress (only "held" entries appear in the sidebar)
+#   status:  held | badge | in_progress (only "held" entries appear in the sidebar;
+#            "badge" is a course badge, shown on the About page only)
 #   image:   optional, official badge file, e.g. /assets/img/certs/oscp.png
 #            (without it, a tile with the short name is drawn instead)
 #   url:     optional, public verification link (Credly, Accredible, ...)
@@ -56,6 +57,13 @@
   issuer: LSTI (Apave)
   status: held
   image: /assets/img/certs/iso-27001-implementer.png
+
+- short: Endpoint Security
+  name: Endpoint Security
+  issuer: Cisco Networking Academy
+  status: badge
+  image: /assets/img/certs/cisco-endpoint-security.png
+  url: https://www.credly.com/badges/0763f6ee-62f4-44f9-aabc-dbff56bac302/public_url
 
 - short: ISO 42001
   name: ISO/IEC 42001 Implementer
