@@ -1,0 +1,65 @@
+{% comment %}
+  Career timeline for the About tab: a rising curve from 2017 to today, with the
+  certifications as milestones and the stages of the path as a band under it.
+  Inline SVG, so it follows the light and dark themes. Positions: x = 60 + (year - 2017) * 840 / 11.
+{% endcomment %}
+{% if site.active_lang == 'fr' %}
+  {% assign c_label = 'Chronogramme de mon parcours, de 2017 à aujourd’hui, avec les certifications comme jalons' %}
+  {% assign c_p1 = 'Génie biomédical' %}{% assign c_p2 = 'Technicien biomédical' %}
+  {% assign c_p3 = 'École d’ingénieur, informatique de santé' %}{% assign c_p4 = 'Pentest et GRC' %}
+  {% assign c_d1 = 'juillet et août 2023' %}{% assign c_d2 = 'juillet 2024' %}
+  {% assign c_d3 = 'octobre 2025' %}{% assign c_d4 = 'septembre 2026' %}
+  {% assign c_next = 'en préparation' %}{% assign c_goal = 'Cap : sécurité de l’IA' %}
+  {% assign c_leg1 = 'Certification obtenue' %}{% assign c_leg2 = 'En préparation' %}
+  {% assign c_today = 'aujourd’hui' %}
+{% else %}
+  {% assign c_label = 'Timeline of my path, from 2017 to today, with certifications as milestones' %}
+  {% assign c_p1 = 'Biomedical engineering' %}{% assign c_p2 = 'Biomedical technician' %}
+  {% assign c_p3 = 'Engineering school, health IT' %}{% assign c_p4 = 'Pentest and GRC' %}
+  {% assign c_d1 = 'July and August 2023' %}{% assign c_d2 = 'July 2024' %}
+  {% assign c_d3 = 'October 2025' %}{% assign c_d4 = 'September 2026' %}
+  {% assign c_next = 'in progress' %}{% assign c_goal = 'Heading: AI security' %}
+  {% assign c_leg1 = 'Certification earned' %}{% assign c_leg2 = 'In progress' %}
+  {% assign c_today = 'today' %}
+{% endif %}
+<figure class="career">
+<div class="career-scroll">
+<svg viewBox="0 0 960 440" role="img" aria-label="{{ c_label }}" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="career-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="career-area-top"/><stop offset="1" class="career-area-bottom"/></linearGradient>
+<marker id="career-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="career-arrowhead"/></marker>
+</defs>
+<path class="career-fill" d="M60,335 C98.2,333.2 225.3,329.0 289,324 C352.7,319.0 396.5,314.0 442,305 C487.5,296.0 529.2,282.2 562,270 C594.8,257.8 611.0,245.7 639,232 C667.0,218.3 703.0,203.7 730,188 C757.0,172.3 789.2,146.3 801,138 L801,366 L60,366 z"/>
+<g class="career-drops">
+<line x1="562" y1="270" x2="562" y2="366"/><line x1="639" y1="232" x2="639" y2="366"/><line x1="730" y1="188" x2="730" y2="366"/><line x1="801" y1="138" x2="801" y2="366"/>
+</g>
+<path class="career-line" d="M60,335 C98.2,333.2 225.3,329.0 289,324 C352.7,319.0 396.5,314.0 442,305 C487.5,296.0 529.2,282.2 562,270 C594.8,257.8 611.0,245.7 639,232 C667.0,218.3 703.0,203.7 730,188 C757.0,172.3 789.2,146.3 801,138"/>
+<path class="career-line career-future" marker-end="url(#career-arrow)" d="M801,138 C812.3,130.3 848.3,105.3 869,92 C889.7,78.7 915.7,63.7 925,58"/>
+<g class="career-phases">
+<rect class="career-ph1" x="60" y="366" width="227" height="26" rx="5"/><text x="173" y="383">{{ c_p1 }}</text>
+<rect class="career-ph2" x="291" y="366" width="149" height="26" rx="5"/><text x="365" y="383">{{ c_p2 }}</text>
+<rect class="career-ph3" x="444" y="366" width="280" height="26" rx="5"/><text x="584" y="383">{{ c_p3 }}</text>
+<rect class="career-ph4" x="728" y="366" width="96" height="26" rx="5"/><text x="776" y="383">{{ c_p4 }}</text>
+</g>
+<g class="career-years">
+<text x="60" y="412">2017</text><text x="136" y="412">2018</text><text x="213" y="412">2019</text><text x="289" y="412">2020</text><text x="365" y="412">2021</text><text x="442" y="412">2022</text><text x="518" y="412">2023</text><text x="595" y="412">2024</text><text x="671" y="412">2025</text><text x="747" y="412">2026</text><text x="824" y="412">{{ c_today }}</text>
+</g>
+<g class="career-labels">
+<text x="550" y="250"><tspan class="career-cert">CompTIA Security+ · ISC2 CC</tspan><tspan class="career-date" x="550" dy="16">{{ c_d1 }}</tspan></text>
+<text x="627" y="205"><tspan class="career-cert">CompTIA PenTest+ · CompTIA CNVP</tspan><tspan class="career-date" x="627" dy="16">{{ c_d2 }}</tspan></text>
+<text x="718" y="160"><tspan class="career-cert">ISO/IEC 27001 Implementer</tspan><tspan class="career-date" x="718" dy="16">{{ c_d3 }}</tspan></text>
+<text x="789" y="112"><tspan class="career-cert">OSCP · OSCP+</tspan><tspan class="career-date" x="789" dy="16">{{ c_d4 }}</tspan></text>
+<text x="857" y="62"><tspan class="career-cert">COAE · CRTO · ISO/IEC 42001</tspan><tspan class="career-date" x="857" dy="16">{{ c_next }}</tspan></text>
+<text class="career-goal" x="938" y="40">{{ c_goal }}</text>
+</g>
+<g class="career-nodes">
+<circle cx="562" cy="270" r="7"/><circle cx="639" cy="232" r="7"/><circle cx="730" cy="188" r="7"/><circle cx="801" cy="138" r="7"/>
+<circle class="career-node-future" cx="869" cy="92" r="7"/>
+</g>
+<g class="career-legend">
+<circle cx="68" cy="60" r="6" class="career-leg-done"/><text x="84" y="64">{{ c_leg1 }}</text>
+<circle cx="68" cy="84" r="6" class="career-node-future"/><text x="84" y="88">{{ c_leg2 }}</text>
+</g>
+</svg>
+</div>
+</figure>

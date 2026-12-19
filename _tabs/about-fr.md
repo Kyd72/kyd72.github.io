@@ -23,6 +23,12 @@ Mon profil couvre les deux versants du métier. Je sais attaquer un système pou
 
 Avoir les deux profils me permet de transformer une vulnérabilité en une décision qu'une direction peut prendre.
 
+## Mon parcours
+
+Je viens du génie biomédical, pas de l'informatique. La cybersécurité et ses certifications m'ont toujours permis de me fixer des objectifs et de piloter mon parcours : chacune m'a donné une cible précise, une échéance et une preuve à l'arrivée.
+
+{% include career-timeline.html %}
+
 ## Ce que vous trouverez ici
 
 - **[Notes](/notes/)** : la sécurité de l'IA (audit technique et gouvernance), et les méthodes issues de ma préparation à l'OSCP, au CRTO et au COAE.

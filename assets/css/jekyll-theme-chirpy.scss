@@ -346,3 +346,120 @@
     }
   }
 }
+
+/* About tab: career timeline */
+.career {
+  margin: 1.25rem 0 1.5rem;
+
+  .career-scroll {
+    overflow-x: auto;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    min-width: 46rem;
+    height: auto;
+    font-family: inherit;
+  }
+
+  .career-area-top {
+    stop-color: var(--link-color);
+    stop-opacity: 0.22;
+  }
+
+  .career-area-bottom {
+    stop-color: var(--link-color);
+    stop-opacity: 0;
+  }
+
+  .career-fill {
+    fill: url(#career-area);
+  }
+
+  .career-line {
+    fill: none;
+    stroke: var(--link-color);
+    stroke-width: 3.5;
+    stroke-linecap: round;
+  }
+
+  .career-future {
+    stroke-dasharray: 2 9;
+  }
+
+  .career-arrowhead {
+    fill: var(--link-color);
+  }
+
+  .career-drops line {
+    stroke: var(--text-muted-color);
+    stroke-width: 1;
+    stroke-dasharray: 2 4;
+    opacity: 0.55;
+  }
+
+  .career-nodes circle,
+  .career-leg-done {
+    fill: var(--link-color);
+    stroke: var(--main-bg);
+    stroke-width: 3;
+  }
+
+  circle.career-node-future {
+    fill: var(--main-bg);
+    stroke: var(--link-color);
+    stroke-width: 2.5;
+    stroke-dasharray: 3 3;
+  }
+
+  .career-phases {
+    rect {
+      stroke: none;
+    }
+
+    text {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-anchor: middle;
+      fill: var(--text-color);
+    }
+
+    .career-ph1 { fill: rgb(128 128 128 / 16%); }
+    .career-ph2 { fill: rgb(128 128 128 / 28%); }
+    .career-ph3 { fill: rgb(60 130 230 / 22%); }
+    .career-ph4 { fill: rgb(60 130 230 / 42%); }
+  }
+
+  .career-years text {
+    font-size: 11px;
+    text-anchor: middle;
+    fill: var(--text-muted-color);
+  }
+
+  .career-labels text {
+    text-anchor: end;
+  }
+
+  .career-cert {
+    font-size: 13.5px;
+    font-weight: 700;
+    fill: var(--text-color);
+  }
+
+  .career-date {
+    font-size: 11.5px;
+    fill: var(--text-muted-color);
+  }
+
+  .career-goal {
+    font-size: 13.5px;
+    font-weight: 700;
+    fill: var(--link-color);
+  }
+
+  .career-legend text {
+    font-size: 12px;
+    fill: var(--text-muted-color);
+  }
+}

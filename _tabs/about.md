@@ -22,6 +22,12 @@ My profile covers both sides of the job. I know how to attack a system to show w
 
 Having both profiles lets me turn a vulnerability into a decision that management can take.
 
+## My path
+
+I come from biomedical engineering, not from computer science. Cybersecurity and its certifications have always let me set goals and steer my path: each one gave me a precise target, a deadline and a proof at the end.
+
+{% include career-timeline.html %}
+
 ## What you will find here
 
 - **[Notes](/notes/)**: AI security (technical audit and governance), and the methods from my OSCP, CRTO and COAE preparation.
