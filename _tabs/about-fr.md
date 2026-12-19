@@ -3,7 +3,7 @@ lang: fr
 title: À propos
 permalink: /about/
 icon: fas fa-info-circle
-order: 5
+order: 6
 ---
 
 Je suis **Francky Accrombessi**, ingénieur cybersécurité et pentester à Toulouse.
@@ -12,7 +12,7 @@ Je travaille des deux côtés de la sécurité. Côté offensif, je réalise des
 
 ## Ce que vous trouverez ici
 
-- **Notes OSCP** : les méthodes et les fiches que j'ai construites en préparant l'OSCP, classées par thème (énumération, élévation de privilèges, Active Directory, pivoting).
+- **[Notes OSCP](/oscp-notes/)** : les méthodes et les fiches que j'ai construites en préparant l'OSCP, classées par thème (énumération, élévation de privilèges, Active Directory, pivoting).
 - **tmd5-0** : la conception de mon orchestrateur de pentest, où un modèle d'IA pilote les outils sans jamais voir les données réelles du client. Commencez par la page [Projets](/projects/).
 - **IA et sécurité offensive** : ce qui marche, ce qui casse, et comment garder un agent IA sous contrôle pendant une mission.
 

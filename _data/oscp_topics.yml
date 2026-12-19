@@ -1,0 +1,45 @@
+# Topics of the OSCP notes, shown on the OSCP Notes tab (_includes/oscp-topics.html).
+#
+#   category: second category of the posts of this topic, after "OSCP Notes"
+#             (same English name in both language versions of a post)
+#   icon:     Font Awesome icon
+#   en / fr:  title and one-line description
+#
+# A topic shows "Coming soon" until a post with its category is published,
+# then it lists those posts.
+
+- category: Enumeration
+  icon: fas fa-magnifying-glass
+  en:
+    title: Enumeration
+    description: Finding what is exposed, from open ports and services to web content, shares and users.
+  fr:
+    title: Énumération
+    description: Trouver ce qui est exposé, des ports et services ouverts au contenu web, aux partages et aux utilisateurs.
+
+- category: Privilege Escalation
+  icon: fas fa-arrow-up-right-dots
+  en:
+    title: Privilege escalation
+    description: Going from a first foothold to administrator or root, on Linux and on Windows.
+  fr:
+    title: Élévation de privilèges
+    description: Passer d'un premier accès à administrateur ou root, sous Linux et sous Windows.
+
+- category: Active Directory
+  icon: fas fa-sitemap
+  en:
+    title: Active Directory
+    description: Mapping a domain, abusing its authentication and its permissions, and moving between machines.
+  fr:
+    title: Active Directory
+    description: Cartographier un domaine, abuser de son authentification et de ses permissions, et se déplacer entre les machines.
+
+- category: Pivoting
+  icon: fas fa-route
+  en:
+    title: Pivoting
+    description: Reaching internal networks through a compromised host, with tunnels and port forwarding.
+  fr:
+    title: Pivoting
+    description: Atteindre les réseaux internes à travers une machine compromise, avec des tunnels et de la redirection de ports.

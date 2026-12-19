@@ -1,0 +1,31 @@
+{% comment %}
+  Topic cards of the OSCP Notes tab, from _data/oscp_topics.yml.
+  A card lists the posts filed under [OSCP Notes, <topic category>],
+  or shows "Coming soon" while there are none.
+{% endcomment %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% assign oscp_posts = site.posts | where_exp: 'post', "post.categories contains 'OSCP Notes'" %}
+<ul class="topic-grid">
+  {% for topic in site.data.oscp_topics %}
+    {% assign text = topic[lang] | default: topic.en %}
+    {% assign topic_posts = oscp_posts | where_exp: 'post', 'post.categories contains topic.category' %}
+    <li class="topic-card{% if topic_posts.size == 0 %} topic-pending{% endif %}">
+      <span class="topic-head">
+        <i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i>
+        <span class="topic-title">{{ text.title }}</span>
+        {% if topic_posts.size == 0 %}
+          <span class="topic-status">{{ t.oscp_soon }}</span>
+        {% endif %}
+      </span>
+      <span class="topic-desc">{{ text.description }}</span>
+      {% if topic_posts.size > 0 %}
+        <ul class="topic-posts">
+          {% for post in topic_posts %}
+            <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

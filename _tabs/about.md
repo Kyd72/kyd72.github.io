@@ -2,7 +2,7 @@
 lang: en
 # the default layout is 'page'
 icon: fas fa-info-circle
-order: 5
+order: 6
 ---
 
 I'm **Francky Accrombessi**, a cybersecurity engineer and pentester based in Toulouse, France.
@@ -11,7 +11,7 @@ I work on both sides of security. On the offensive side, I run penetration tests
 
 ## What you will find here
 
-- **OSCP notes**: the methods and cheat sheets I built while preparing the OSCP, organized by topic (enumeration, privilege escalation, Active Directory, pivoting).
+- **[OSCP notes](/oscp-notes/)**: the methods and cheat sheets I built while preparing the OSCP, organized by topic (enumeration, privilege escalation, Active Directory, pivoting).
 - **tmd5-0**: the design of my pentest orchestrator, where an AI model drives the tools but never sees real client data. Start with the [Projects](/projects/) page.
 - **AI and offensive security**: what works, what breaks, and how to keep an AI agent under control during an engagement.
 

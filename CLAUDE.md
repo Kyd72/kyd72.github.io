@@ -23,8 +23,9 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - Never publish client names, employer details, exam content, PEN-200 exercise solutions or lab machine walkthroughs.
 - tmd5-0 is a private repository: describe its design, do not paste its code or configuration.
 - State limits honestly. No claim without something to back it.
-- Sections: `OSCP Notes` (category), `tmd5-0` (category), plus the Projects and About tabs.
+- Sections: `OSCP Notes` (category and tab), `tmd5-0` (category), plus the Projects and About tabs.
 - A template for OSCP notes is in `_drafts/oscp-note-template.md`.
+- The OSCP Notes tab (`_tabs/oscp-notes.md`, `_tabs/oscp-notes-fr.md`) lists the topics of `_data/oscp_topics.yml`. A note appears under a topic when its categories are `[OSCP Notes, <topic category>]`; a topic with no note shows "Coming soon".
 
 ## Workflow
 

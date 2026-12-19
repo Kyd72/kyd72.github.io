@@ -127,3 +127,69 @@
   height: auto;
   min-height: 3rem;
 }
+
+/* OSCP Notes tab: topic cards */
+.content ul.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 0.9rem;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+  list-style: none;
+}
+
+.topic-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--tag-border);
+  border-radius: 0.75rem;
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+
+  .topic-head {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    i {
+      color: var(--link-color);
+    }
+  }
+
+  .topic-title {
+    font-weight: 600;
+  }
+
+  .topic-status {
+    margin-left: auto;
+    font-size: 0.75rem;
+    white-space: nowrap;
+    color: var(--text-muted-color);
+    padding: 0.1rem 0.5rem;
+    border: 1px dashed var(--text-muted-color);
+    border-radius: 0.6rem;
+  }
+
+  .topic-desc {
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--text-muted-color);
+  }
+
+  ul.topic-posts {
+    margin: 0.25rem 0 0;
+    padding-left: 1.1rem;
+    font-size: 0.92rem;
+  }
+
+  &.topic-pending {
+    border-style: dashed;
+    box-shadow: none;
+
+    .topic-head i {
+      color: var(--text-muted-color);
+    }
+  }
+}

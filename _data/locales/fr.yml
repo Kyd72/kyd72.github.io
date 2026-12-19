@@ -16,6 +16,7 @@ tabs:
   archives: Archives
   about: À propos
   projects: Projets
+  oscp-notes: Notes OSCP
 
 # the text displayed in the search bar & search results
 search:
