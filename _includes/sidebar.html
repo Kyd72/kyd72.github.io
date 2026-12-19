@@ -16,11 +16,15 @@
     {% comment %} Certifications held, from _data/certifications.yml {% endcomment %}
     {% assign held_certs = site.data.certifications | where: 'status', 'held' %}
     {% if held_certs.size > 0 %}
-      <ul class="sidebar-certs" aria-label="{{ site.data.site_text[include.lang].certs_label }}">
-        {% for cert in held_certs %}
-          <li title="{{ cert.name }} ({{ cert.issuer }})">{{ cert.short }}</li>
+      {% assign cert_groups = held_certs | group_by: 'group' %}
+      <dl class="sidebar-certs" aria-label="{{ site.data.site_text[include.lang].certs_label }}">
+        {% for g in cert_groups %}
+          <div>
+            <dt>{{ g.name }}</dt>
+            <dd>{% for cert in g.items %}<span title="{{ cert.name }}">{{ cert.label | default: cert.short }}</span>{% endfor %}</dd>
+          </div>
         {% endfor %}
-      </ul>
+      </dl>
     {% endif %}
     <p class="site-subtitle fst-italic mb-0">{{ site.data.site_text[include.lang].tagline | default: site.tagline }}</p>
   </header>

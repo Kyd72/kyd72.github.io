@@ -31,7 +31,7 @@
       fr: Fondamentaux de la sécurité
       items:
         - { name: CompTIA Security+, year: 2023 }
-        - { name: ISC2 CC, year: 2023 }
+        - { name: ISC² CC, year: 2023 }
     - en: First steps in offensive security
       fr: Premiers pas en sécurité offensive
       items:

@@ -11,6 +11,8 @@
 #   url:     optional, public verification link (Credly, Accredible, ...)
 
 - short: OSCP
+  group: OffSec
+  label: OSCP
   name: OffSec Certified Professional
   issuer: OffSec
   status: held
@@ -18,6 +20,8 @@
   url: https://credentials.offsec.com/d751732b-9f8b-4690-8ef3-da643978f057
 
 - short: OSCP+
+  group: OffSec
+  label: OSCP+
   name: OffSec Certified Professional Plus
   issuer: OffSec
   status: held
@@ -25,6 +29,8 @@
   url: https://credentials.offsec.com/1f7b61fd-c64e-4f27-bf42-85ac3e8f78e5
 
 - short: CompTIA PenTest+
+  group: CompTIA
+  label: PenTest+
   name: CompTIA PenTest+
   issuer: CompTIA
   status: held
@@ -32,6 +38,8 @@
   url: https://www.credly.com/badges/69dedc34-a9d3-418b-be90-051db29c1764/public_url
 
 - short: CompTIA Security+
+  group: CompTIA
+  label: Security+
   name: CompTIA Security+
   issuer: CompTIA
   status: held
@@ -39,20 +47,26 @@
   url: https://www.credly.com/badges/98aea141-fde4-49d4-b1b7-cea3003b1e61/public_url
 
 - short: CompTIA CNVP
+  group: CompTIA
+  label: CNVP
   name: CompTIA Network Vulnerability Assessment Professional
   issuer: CompTIA
   status: held
   image: /assets/img/certs/cnvp.png
   url: https://www.credly.com/badges/98435380-b065-4c63-81b5-e467c50e52d2/public_url
 
-- short: CC
+- short: ISC² CC
+  group: ISC²
+  label: CC
   name: Certified in Cybersecurity
-  issuer: ISC2
+  issuer: ISC²
   status: held
   image: /assets/img/certs/isc2-cc.png
   url: https://www.credly.com/badges/a34cdeb9-9701-4089-aa5c-0e0c575e112e/public_url
 
 - short: ISO 27001
+  group: ISO/IEC
+  label: 27001 Implementer
   name: ISO/IEC 27001:2022 Implementer
   issuer: LSTI (Apave)
   status: held

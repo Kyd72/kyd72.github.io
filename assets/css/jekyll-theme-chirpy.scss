@@ -16,24 +16,44 @@
 
 /* Sidebar: certifications held, under the name */
 #sidebar .sidebar-certs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem;
-  margin: 0.25rem 0 0.75rem;
-  padding: 0;
-  list-style: none;
+  margin: 0.4rem 0 0.9rem;
+  padding: 0.5rem 0 0.5rem 0.7rem;
+  border-left: 2px solid var(--link-color);
+  font-size: 0.78rem;
+  line-height: 1.35;
 
-  li {
-    font-size: 0.72rem;
+  > div {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.12rem 0;
+  }
+
+  dt {
+    flex: 0 0 4.1rem;
+    margin: 0;
+    font-size: 0.68rem;
     font-weight: 600;
-    line-height: 1;
-    letter-spacing: 0.2px;
-    padding: 0.3rem 0.5rem;
-    border: 1px solid var(--tag-border);
-    border-radius: 0.6rem;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    line-height: 1.55;
     color: var(--sidebar-muted-color);
-    background: var(--sidebar-btn-bg);
-    white-space: nowrap;
+    opacity: 0.8;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 700;
+    color: var(--sidebar-active-color);
+
+    span {
+      white-space: nowrap;
+    }
+
+    span:not(:last-child)::after {
+      content: ' · ';
+      font-weight: 400;
+      opacity: 0.6;
+    }
   }
 }
 
