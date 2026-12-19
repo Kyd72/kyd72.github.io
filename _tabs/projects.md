@@ -15,20 +15,7 @@ Most AI pentest agents send target IP addresses, hostnames and credentials strai
 
 ### How it works
 
-```text
-   OPERATOR                   ORCHESTRATOR                    ATTACKER
-   (the model + you)          (holds the secrets)             (Kali tools, no shell)
-  +----------------+        +-----------------------+       +---------------------+
-  | model sees     |  MCP   | detokenize            |  SSH  | runner re-checks    |
-  | TOKENS only    | -----> | check scope           | ----> | the command against |
-  | e.g. HOST_0001 |        | build the REAL command|       | its own allowlist,  | --> target
-  |                | <----- | retokenize the output | <---- | then runs it        |
-  +----------------+        +-----------------------+       +---------------------+
-    UNTRUSTED ZONE            BOUNDARY 1 (code)               BOUNDARY 2 (code)
-
-  Separate channel, for the human only: an operator console on 127.0.0.1
-  shows the real command and real values, so you can approve or refuse.
-```
+{% include tmd5-flow.html %}
 
 1. **The model proposes.** It calls a typed tool through MCP, using tokens.
 2. **Code decides.** The orchestrator resolves the token to the real target, puts it in canonical form, checks it against the engagement scope, and builds the actual command.

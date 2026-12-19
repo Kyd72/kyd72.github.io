@@ -17,20 +17,7 @@ La plupart des agents de pentest par IA envoient les adresses IP, les noms d'hô
 
 ### Comment ça marche
 
-```text
-   OPÉRATEUR                  ORCHESTRATEUR                   ATTAQUANT
-   (le modèle + vous)         (détient les secrets)           (outils Kali, sans shell)
-  +----------------+        +-----------------------+       +---------------------+
-  | le modèle voit |  MCP   | détokenise            |  SSH  | le runner revérifie |
-  | des JETONS     | -----> | vérifie le périmètre  | ----> | la commande avec sa |
-  | ex. HOST_0001  |        | construit la VRAIE    |       | propre liste blanche| --> cible
-  |                | <----- | commande, retokenise  | <---- | puis l'exécute      |
-  +----------------+        +-----------------------+       +---------------------+
-    ZONE NON FIABLE           FRONTIÈRE 1 (code)              FRONTIÈRE 2 (code)
-
-  Canal séparé, réservé à l'humain : une console opérateur sur 127.0.0.1
-  affiche la vraie commande et les vraies valeurs, pour approuver ou refuser.
-```
+{% include tmd5-flow.html %}
 
 1. **Le modèle propose.** Il appelle un outil typé via MCP, avec des jetons.
 2. **Le code décide.** L'orchestrateur résout le jeton en cible réelle, la met sous forme canonique, la compare au périmètre de la mission et construit la commande.

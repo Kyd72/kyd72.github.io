@@ -1,0 +1,65 @@
+{% comment %}
+  Architecture diagram of tmd5-0 for the Projects tab, in the language being built.
+  Plain HTML and CSS, so it follows the light and dark themes and stacks on small screens.
+{% endcomment %}
+{% if site.active_lang == 'fr' %}
+  {% assign f_op = 'Opérateur' %}{% assign f_op_sub = 'le modèle + vous' %}
+  {% assign f_op_1 = 'Le modèle ne voit que des <strong>jetons</strong>, par exemple <code>HOST_0001</code>' %}
+  {% assign f_op_zone = 'Zone non fiable' %}
+  {% assign f_or = 'Orchestrateur' %}{% assign f_or_sub = 'détient les secrets' %}
+  {% assign f_or_1 = 'détokenise' %}{% assign f_or_2 = 'vérifie le périmètre' %}
+  {% assign f_or_3 = 'construit la <strong>vraie</strong> commande' %}{% assign f_or_4 = 'retokenise la sortie' %}
+  {% assign f_or_zone = 'Frontière 1 (code)' %}
+  {% assign f_at = 'Attaquant' %}{% assign f_at_sub = 'outils Kali, sans shell' %}
+  {% assign f_at_1 = 'Le runner revérifie la commande avec sa propre liste blanche, puis l’exécute' %}
+  {% assign f_at_zone = 'Frontière 2 (code)' %}
+  {% assign f_target = 'Cible' %}
+  {% assign f_note = '<strong>Canal séparé, réservé à l’humain :</strong> une console opérateur sur 127.0.0.1 affiche la vraie commande et les vraies valeurs, pour approuver ou refuser.' %}
+  {% assign f_label = 'Schéma de l’architecture de tmd5-0' %}
+{% else %}
+  {% assign f_op = 'Operator' %}{% assign f_op_sub = 'the model + you' %}
+  {% assign f_op_1 = 'The model sees <strong>tokens</strong> only, for example <code>HOST_0001</code>' %}
+  {% assign f_op_zone = 'Untrusted zone' %}
+  {% assign f_or = 'Orchestrator' %}{% assign f_or_sub = 'holds the secrets' %}
+  {% assign f_or_1 = 'detokenizes' %}{% assign f_or_2 = 'checks the scope' %}
+  {% assign f_or_3 = 'builds the <strong>real</strong> command' %}{% assign f_or_4 = 'retokenizes the output' %}
+  {% assign f_or_zone = 'Boundary 1 (code)' %}
+  {% assign f_at = 'Attacker' %}{% assign f_at_sub = 'Kali tools, no shell' %}
+  {% assign f_at_1 = 'The runner re-checks the command against its own allowlist, then runs it' %}
+  {% assign f_at_zone = 'Boundary 2 (code)' %}
+  {% assign f_target = 'Target' %}
+  {% assign f_note = '<strong>Separate channel, for the human only:</strong> an operator console on 127.0.0.1 shows the real command and real values, so you can approve or refuse.' %}
+  {% assign f_label = 'Architecture diagram of tmd5-0' %}
+{% endif %}
+<figure class="flow" role="group" aria-label="{{ f_label }}">
+  <div class="flow-row">
+    <div class="flow-box flow-untrusted">
+      <span class="flow-title">{{ f_op }}</span>
+      <span class="flow-sub">{{ f_op_sub }}</span>
+      <span class="flow-body">{{ f_op_1 }}</span>
+      <span class="flow-zone">{{ f_op_zone }}</span>
+    </div>
+    <div class="flow-link"><span>MCP</span><i class="fas fa-arrows-left-right" aria-hidden="true"></i></div>
+    <div class="flow-box flow-boundary">
+      <span class="flow-title">{{ f_or }}</span>
+      <span class="flow-sub">{{ f_or_sub }}</span>
+      <ul class="flow-body">
+        <li>{{ f_or_1 }}</li>
+        <li>{{ f_or_2 }}</li>
+        <li>{{ f_or_3 }}</li>
+        <li>{{ f_or_4 }}</li>
+      </ul>
+      <span class="flow-zone">{{ f_or_zone }}</span>
+    </div>
+    <div class="flow-link"><span>SSH</span><i class="fas fa-arrows-left-right" aria-hidden="true"></i></div>
+    <div class="flow-box flow-boundary">
+      <span class="flow-title">{{ f_at }}</span>
+      <span class="flow-sub">{{ f_at_sub }}</span>
+      <span class="flow-body">{{ f_at_1 }}</span>
+      <span class="flow-zone">{{ f_at_zone }}</span>
+    </div>
+    <div class="flow-link flow-out"><i class="fas fa-arrow-right" aria-hidden="true"></i></div>
+    <div class="flow-target"><i class="fas fa-bullseye" aria-hidden="true"></i>{{ f_target }}</div>
+  </div>
+  <figcaption class="flow-note"><i class="fas fa-user-shield" aria-hidden="true"></i><span>{{ f_note }}</span></figcaption>
+</figure>

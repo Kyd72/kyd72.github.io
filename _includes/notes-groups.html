@@ -1,0 +1,48 @@
+{% comment %}
+  Sections of the Notes tab, from _data/notes.yml.
+  A section lists the posts whose first category is its `category`; its topics
+  list the posts that also carry the topic category. Empty ones show "Coming soon".
+  The output is put on one line: indented HTML would be read as a code block by Markdown.
+{% endcomment %}
+{% capture notes_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% for group in site.data.notes %}
+  {% assign text = group[lang] | default: group.en %}
+  {% assign group_posts = site.posts | where_exp: 'post', 'post.categories contains group.category' %}
+  <h2 id="{{ group.category | slugify }}" class="notes-group-title">
+    {{ text.title }}
+    {% if group_posts.size == 0 %}<span class="topic-status">{{ t.notes_soon }}</span>{% endif %}
+  </h2>
+  <p>{{ text.description }}</p>
+  {% if group.topics %}
+    <ul class="topic-grid">
+      {% for topic in group.topics %}
+        {% assign topic_text = topic[lang] | default: topic.en %}
+        {% assign topic_posts = group_posts | where_exp: 'post', 'post.categories contains topic.category' %}
+        <li class="topic-card{% if topic_posts.size == 0 %} topic-pending{% endif %}">
+          <span class="topic-head">
+            <i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i>
+            <span class="topic-title">{{ topic_text.title }}</span>
+          </span>
+          <span class="topic-desc">{{ topic_text.description }}</span>
+          {% if topic_posts.size > 0 %}
+            <ul class="topic-posts">
+              {% for post in topic_posts %}
+                <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% elsif group_posts.size > 0 %}
+    <ul>
+      {% for post in group_posts %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+<div class="notes-groups" markdown="0">{{ notes_html | strip_newlines | strip }}</div>

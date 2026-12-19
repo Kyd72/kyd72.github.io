@@ -24,7 +24,7 @@ Having both profiles lets me turn a vulnerability into a decision that managemen
 
 ## What you will find here
 
-- **[OSCP notes](/oscp-notes/)**: the methods and cheat sheets I built while preparing the OSCP, organized by topic (enumeration, privilege escalation, Active Directory, pivoting).
+- **[Notes](/notes/)**: AI security (technical audit and governance), and the methods from my OSCP, CRTO and COAE preparation.
 - **tmd5-0**: the design of my pentest orchestrator, where an AI model drives the tools but never sees real client data. Start with the [Projects](/projects/) page.
 - **AI and offensive security**: what works, what breaks, and how to keep an AI agent under control during an engagement.
 

@@ -15,17 +15,17 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - Categories and tags: use the same names (in English) in both language versions of a post. The language switch links each category and tag page to its counterpart, and the build fails if that page does not exist.
 - Tabs: `_tabs/<name>.md` (English) and `_tabs/<name>-fr.md` (French, with `permalink: /<name>/` and a French `title`).
 - Interface strings: `_data/locales/fr.yml` (copied from the theme's `fr-FR.yml`), plus `_data/site_text.yml` for the tagline.
-- `_includes/lang.html`, `_includes/sidebar.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline, the certifications held under the name and a language switch: re-copy it when upgrading the theme.
-- Known limit: the search index (`/assets/js/data/search.json`) is built for English only.
+- `_includes/lang.html`, `_includes/sidebar.html`, `_includes/search-loader.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline, the certifications held under the name and a language switch: re-copy it when upgrading the theme.
+- Search: `search.json` at the root is built once per language (`/search.json`, `/fr/search.json`) and `_includes/search-loader.html` (copied from the theme) loads the one of the current language. The theme's own `/assets/js/data/search.json` is English only and no longer used.
 
 ## Content rules
 
-- Never publish client names, employer details, exam content, PEN-200 exercise solutions or lab machine walkthroughs.
+- Never publish client names, employer details, exam content (OSCP, CRTO, COAE or any other), course exercise solutions or lab machine walkthroughs.
 - tmd5-0 is a private repository: describe its design, do not paste its code or configuration.
 - State limits honestly. No claim without something to back it.
-- Sections: `OSCP Notes` (category and tab), `tmd5-0` (category), plus the Projects and About tabs.
-- A template for OSCP notes is in `_drafts/oscp-note-template.md`.
-- The OSCP Notes tab (`_tabs/oscp-notes.md`, `_tabs/oscp-notes-fr.md`) lists the topics of `_data/oscp_topics.yml`. A note appears under a topic when its categories are `[OSCP Notes, <topic category>]`; a topic with no note shows "Coming soon".
+- Sections: the Notes tab (categories `AI Security`, `OSCP Notes`, `CRTO Notes`, `COAE Notes`), `tmd5-0` (category), plus the Projects and About tabs.
+- A template for notes is in `_drafts/note-template.md`.
+- The Notes tab (`_tabs/notes.md`, `_tabs/notes-fr.md`) lists the sections and topics of `_data/notes.yml`. A note appears in a section when its first category is the section's, and under a topic when its second category is the topic's; an empty section or topic shows "Coming soon".
 
 ## Workflow
 

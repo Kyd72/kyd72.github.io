@@ -25,7 +25,7 @@ Avoir les deux profils me permet de transformer une vulnérabilité en une déci
 
 ## Ce que vous trouverez ici
 
-- **[Notes OSCP](/oscp-notes/)** : les méthodes et les fiches que j'ai construites en préparant l'OSCP, classées par thème (énumération, élévation de privilèges, Active Directory, pivoting).
+- **[Notes](/notes/)** : la sécurité de l'IA (audit technique et gouvernance), et les méthodes issues de ma préparation à l'OSCP, au CRTO et au COAE.
 - **tmd5-0** : la conception de mon orchestrateur de pentest, où un modèle d'IA pilote les outils sans jamais voir les données réelles du client. Commencez par la page [Projets](/projects/).
 - **IA et sécurité offensive** : ce qui marche, ce qui casse, et comment garder un agent IA sous contrôle pendant une mission.
 

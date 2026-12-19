@@ -1,16 +1,16 @@
 # Text of the site that changes with the language
-# (used by _includes/sidebar.html, certifications.html and oscp-topics.html).
+# (used by _includes/sidebar.html, certifications.html and notes-groups.html).
 en:
   tagline: Offensive security, governance and AI security
   switch_label: Lire en français
   certs_label: Certifications held
   cert_in_progress: In progress
   cert_verify: Verify
-  oscp_soon: Coming soon
+  notes_soon: Coming soon
 fr:
   tagline: Sécurité offensive, gouvernance et sécurité de l'IA
   switch_label: Read in English
   certs_label: Certifications détenues
   cert_in_progress: En cours
   cert_verify: Vérifier
-  oscp_soon: À venir
+  notes_soon: À venir

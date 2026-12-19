@@ -1,0 +1,92 @@
+# Sections of the Notes tab (_includes/notes-groups.html).
+#
+#   category: first category of the posts of this section
+#             (same English name in both language versions of a post)
+#   en / fr:  title and description
+#   topics:   optional. Each topic has a `category` (second category of its posts),
+#             a Font Awesome `icon`, and a title and description in en / fr.
+#
+# A section or a topic shows "Coming soon" until a post with its categories is
+# published, then it lists those posts.
+
+- category: AI Security
+  en:
+    title: AI security
+    description: Auditing and governing systems built on AI models. This is my specialization.
+  fr:
+    title: Sécurité de l'IA
+    description: Auditer et encadrer les systèmes construits sur des modèles d'IA. C'est ma spécialisation.
+  topics:
+    - category: Technical Audit
+      icon: fas fa-microscope
+      en:
+        title: Technical audit
+        description: Assessing what a model or an agent can really do, leak, or be tricked into doing.
+      fr:
+        title: Audit technique
+        description: Évaluer ce qu'un modèle ou un agent peut réellement faire, laisser fuiter ou se laisser détourner à faire.
+    - category: Governance
+      icon: fas fa-scale-balanced
+      en:
+        title: Governance
+        description: Framing the use of AI in an organization with risk analysis, rules and evidence, with ISO/IEC 42001 as a reference.
+      fr:
+        title: Gouvernance
+        description: Encadrer l'usage de l'IA dans une organisation avec l'analyse de risques, des règles et des preuves, en s'appuyant sur ISO/IEC 42001.
+
+- category: OSCP Notes
+  en:
+    title: OSCP
+    description: The methods and cheat sheets I built while preparing the OSCP, organized by topic.
+  fr:
+    title: OSCP
+    description: Les méthodes et les fiches que j'ai construites en préparant l'OSCP, classées par thème.
+  topics:
+    - category: Enumeration
+      icon: fas fa-magnifying-glass
+      en:
+        title: Enumeration
+        description: Finding what is exposed, from open ports and services to web content, shares and users.
+      fr:
+        title: Énumération
+        description: Trouver ce qui est exposé, des ports et services ouverts au contenu web, aux partages et aux utilisateurs.
+    - category: Privilege Escalation
+      icon: fas fa-arrow-up-right-dots
+      en:
+        title: Privilege escalation
+        description: Going from a first foothold to administrator or root, on Linux and on Windows.
+      fr:
+        title: Élévation de privilèges
+        description: Passer d'un premier accès à administrateur ou root, sous Linux et sous Windows.
+    - category: Active Directory
+      icon: fas fa-sitemap
+      en:
+        title: Active Directory
+        description: Mapping a domain, abusing its authentication and its permissions, and moving between machines.
+      fr:
+        title: Active Directory
+        description: Cartographier un domaine, abuser de son authentification et de ses permissions, et se déplacer entre les machines.
+    - category: Pivoting
+      icon: fas fa-route
+      en:
+        title: Pivoting
+        description: Reaching internal networks through a compromised host, with tunnels and port forwarding.
+      fr:
+        title: Pivoting
+        description: Atteindre les réseaux internes à travers une machine compromise, avec des tunnels et de la redirection de ports.
+
+- category: CRTO Notes
+  en:
+    title: CRTO
+    description: Red team operations, noted down while I prepare the CRTO (Certified Red Team Operator).
+  fr:
+    title: CRTO
+    description: Les opérations red team, notées pendant ma préparation au CRTO (Certified Red Team Operator).
+
+- category: COAE Notes
+  en:
+    title: COAE
+    description: Offensive security applied to AI systems, noted down while I prepare the Hack The Box COAE (Certified Offensive AI Expert).
+  fr:
+    title: COAE
+    description: La sécurité offensive appliquée aux systèmes d'IA, notée pendant ma préparation au COAE de Hack The Box (Certified Offensive AI Expert).
