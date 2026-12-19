@@ -43,10 +43,13 @@
   dd {
     margin: 0;
     font-weight: 700;
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 0;
     color: var(--sidebar-active-color);
 
     span {
-      white-space: nowrap;
+      white-space: pre;
     }
 
     span:not(:last-child)::after {
