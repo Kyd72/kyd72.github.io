@@ -15,7 +15,7 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - Categories and tags: use the same names (in English) in both language versions of a post. The language switch links each category and tag page to its counterpart, and the build fails if that page does not exist.
 - Tabs: `_tabs/<name>.md` (English) and `_tabs/<name>-fr.md` (French, with `permalink: /<name>/` and a French `title`).
 - Interface strings: `_data/locales/fr.yml` (copied from the theme's `fr-FR.yml`), plus `_data/site_text.yml` for the tagline.
-- `_includes/lang.html`, `_includes/sidebar.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline and a language switch: re-copy it when upgrading the theme.
+- `_includes/lang.html`, `_includes/sidebar.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline, the certifications held under the name and a language switch: re-copy it when upgrading the theme.
 - Known limit: the search index (`/assets/js/data/search.json`) is built for English only.
 
 ## Content rules

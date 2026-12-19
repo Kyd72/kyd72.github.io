@@ -17,11 +17,7 @@ I work on both sides of security. On the offensive side, I run penetration tests
 
 ## Certifications
 
-- OffSec **OSCP** and **OSCP+**
-- CompTIA **PenTest+**, **Security+** and **CNVP**
-- ISC2 **Certified in Cybersecurity (CC)**
-- **ISO/IEC 27001:2022 Implementer** (LSTI)
-- In progress: **CRTO** (Certified Red Team Operator) and Hack The Box **COAE** (Certified Offensive AI Expert)
+{% include certifications.html %}
 
 I am also a verified professional in Anthropic's Cyber Verification Program.
 

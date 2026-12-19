@@ -1,4 +1,4 @@
-<!-- The Side Bar (copied from jekyll-theme-chirpy 7.6, with a localized tagline and a language switch) -->
+<!-- The Side Bar (copied from jekyll-theme-chirpy 7.6, with a localized tagline, the certifications held and a language switch) -->
 
 <aside aria-label="Sidebar" id="sidebar" class="d-flex flex-column align-items-end">
   <header class="profile-wrapper">
@@ -12,6 +12,15 @@
     </a>
 
     <a class="site-title d-block" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    {% comment %} Certifications held, from _data/certifications.yml {% endcomment %}
+    {% assign held_certs = site.data.certifications | where: 'status', 'held' %}
+    {% if held_certs.size > 0 %}
+      <ul class="sidebar-certs" aria-label="{{ site.data.site_text[include.lang].certs_label }}">
+        {% for cert in held_certs %}
+          <li title="{{ cert.name }} ({{ cert.issuer }})">{{ cert.short }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
     <p class="site-subtitle fst-italic mb-0">{{ site.data.site_text[include.lang].tagline | default: site.tagline }}</p>
   </header>
   <!-- .profile-wrapper -->

@@ -1,0 +1,122 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* Sidebar: certifications held, under the name */
+#sidebar .sidebar-certs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0.25rem 0 0.75rem;
+  padding: 0;
+  list-style: none;
+
+  li {
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.2px;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid var(--tag-border);
+    border-radius: 0.6rem;
+    color: var(--sidebar-muted-color);
+    background: var(--sidebar-btn-bg);
+    white-space: nowrap;
+  }
+}
+
+/* About page: certification cards */
+.content ul.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.9rem;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+  list-style: none;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.3rem;
+  padding: 1rem 0.75rem;
+  border: 1px solid var(--tag-border);
+  border-radius: 0.75rem;
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+
+  .cert-badge {
+    width: 6rem;
+    height: 6rem;
+    margin-bottom: 0.35rem;
+    object-fit: contain;
+  }
+
+  .cert-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid var(--link-color);
+    color: var(--link-color);
+    font-weight: 800;
+    font-size: 1rem;
+    line-height: 1.1;
+    padding: 0.4rem;
+  }
+
+  .cert-name {
+    font-weight: 600;
+    font-size: 0.9rem;
+    line-height: 1.25;
+  }
+
+  .cert-issuer,
+  .cert-status,
+  .cert-verify {
+    font-size: 0.78rem;
+    color: var(--text-muted-color);
+  }
+
+  .cert-status {
+    margin-top: auto;
+    padding: 0.1rem 0.5rem;
+    border: 1px dashed var(--text-muted-color);
+    border-radius: 0.6rem;
+  }
+
+  .cert-verify {
+    margin-top: auto;
+  }
+
+  &.cert-in-progress {
+    border-style: dashed;
+    box-shadow: none;
+
+    .cert-tile {
+      border-style: dashed;
+      border-color: var(--text-muted-color);
+      color: var(--text-muted-color);
+    }
+  }
+}
+
+/* Sidebar: let a three-line tagline push the menu down instead of overlapping it */
+#sidebar .site-subtitle {
+  height: auto;
+  min-height: 3rem;
+}

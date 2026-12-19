@@ -1,0 +1,55 @@
+# Certifications, shown on the About page (_includes/certifications.html)
+# and, for the ones held, in the sidebar under the name (_includes/sidebar.html).
+#
+#   short:   label used in the sidebar and as the fallback tile
+#   name:    full name, shown on the About page
+#   issuer:  organization that delivers the certification
+#   status:  held | in_progress (only "held" entries appear in the sidebar)
+#   image:   optional, official badge file, e.g. /assets/img/certs/oscp.png
+#            (without it, a tile with the short name is drawn instead)
+#   url:     optional, public verification link (Credly, Accredible, ...)
+
+- short: OSCP
+  name: Offensive Security Certified Professional
+  issuer: OffSec
+  status: held
+
+- short: OSCP+
+  name: OffSec Certified Professional+
+  issuer: OffSec
+  status: held
+
+- short: PenTest+
+  name: CompTIA PenTest+
+  issuer: CompTIA
+  status: held
+
+- short: Security+
+  name: CompTIA Security+
+  issuer: CompTIA
+  status: held
+
+- short: CNVP
+  name: CompTIA Network Vulnerability Assessment Professional
+  issuer: CompTIA
+  status: held
+
+- short: CC
+  name: Certified in Cybersecurity
+  issuer: ISC2
+  status: held
+
+- short: ISO 27001
+  name: ISO/IEC 27001:2022 Implementer
+  issuer: LSTI
+  status: held
+
+- short: CRTO
+  name: Certified Red Team Operator
+  issuer: Zero-Point Security
+  status: in_progress
+
+- short: COAE
+  name: Certified Offensive AI Expert
+  issuer: Hack The Box
+  status: in_progress

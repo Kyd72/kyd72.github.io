@@ -1,0 +1,26 @@
+{% comment %}
+  Grid of certification cards, from _data/certifications.yml.
+  A card shows the official badge when `image` is set, a plain tile otherwise.
+{% endcomment %}
+{% assign t = site.data.site_text[site.active_lang] | default: site.data.site_text.en %}
+<ul class="cert-grid">
+  {% for cert in site.data.certifications %}
+    <li class="cert-card{% if cert.status == 'in_progress' %} cert-in-progress{% endif %}">
+      {% if cert.image %}
+        {%- capture cert_img -%}{% include media-url.html src=cert.image %}{%- endcapture -%}
+        <img class="cert-badge" src="{{ cert_img }}" alt="{{ cert.short }}" width="96" height="96" loading="lazy">
+      {% else %}
+        <span class="cert-badge cert-tile" aria-hidden="true">{{ cert.short }}</span>
+      {% endif %}
+      <span class="cert-name">{{ cert.name }}</span>
+      <span class="cert-issuer">{{ cert.issuer }}</span>
+      {% if cert.status == 'in_progress' %}
+        <span class="cert-status">{{ t.cert_in_progress }}</span>
+      {% elsif cert.url %}
+        <a class="cert-verify" href="{{ cert.url }}" target="_blank" rel="noopener noreferrer">
+          {{- t.cert_verify }} <i class="fas fa-arrow-up-right-from-square fa-xs"></i>
+        </a>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
