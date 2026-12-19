@@ -6,7 +6,7 @@ icon: fas fa-info-circle
 order: 6
 ---
 
-Je suis **Francky Accrombessi**, ingénieur cybersécurité.
+Je suis **Francky Accrombessi**, ingénieur cybersécurité, avec près de 5 ans d'expérience dont 3 en cybersécurité.
 
 Mon profil couvre les deux versants du métier. Je sais attaquer un système pour en montrer les failles, et je sais construire le cadre qui permet à une organisation de les corriger dans le bon ordre. Aujourd'hui, je mets ces deux compétences au service d'un même sujet : **la sécurité de l'intelligence artificielle**.
 

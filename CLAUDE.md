@@ -27,6 +27,7 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - Sections: the Notes tab (categories `AI Security`, `OSCP Notes`, `CRTO Notes`, `COAE Notes`), `tmd5-0` (category), plus the Projects and About tabs.
 - A template for notes is in `_drafts/note-template.md`.
 - The Notes tab (`_tabs/notes.md`, `_tabs/notes-fr.md`) is an entry page: one card per section of `_data/notes.yml`, each linking to the section page `/notes/<slug>/` (`pages/notes/<slug>.md` and `<slug>-fr.md`). A note appears in a section when its first category is the section's, and under a topic when its second category is the topic's; an empty section or topic shows "Coming soon". To add a section, add it to `_data/notes.yml` and create its two pages.
+- The career path on the About tab comes from `_data/career.yml` (`_includes/career-timeline.html`): one step per position, no dates on past steps, no school, employer or country names.
 - The Projects tab (`_tabs/projects.md`, `_tabs/projects-fr.md`) is an entry page too: one card per project of `_data/projects.yml`, each linking to `/projects/<slug>/` (`pages/projects/<slug>.md` and `<slug>-fr.md`).
 
 ## Workflow

@@ -1,0 +1,42 @@
+# Steps of the career path shown on the About page (_includes/career-timeline.html).
+# Steps follow each other without dates: only durations are shown.
+#
+#   duration:  en / fr, shown first
+#   role:      en / fr, the job title
+#   contract:  en / fr, shown small
+#   degree:    optional, en / fr: a degree obtained just before this step
+#   current:   true for the position held today
+#   milestones: certifications earned during the step (name, year),
+#               or being prepared (pending: true)
+
+- duration: { en: 2 years, fr: 2 ans }
+  role: { en: IT and security technician, fr: Technicien informatique et sécurité }
+  contract: { en: Permanent, fr: CDI }
+  degree: { en: Bachelor's degree in biomedical engineering, fr: Licence en ingénierie biomédicale }
+
+- duration: { en: 2 years, fr: 2 ans }
+  role: { en: Assistant CISO, fr: Assistant RSSI }
+  contract: { en: Work-study, fr: Alternance }
+  milestones:
+    - { name: CompTIA Security+, year: 2023 }
+    - { name: ISC2 CC, year: 2023 }
+    - { name: CompTIA PenTest+, year: 2024 }
+    - { name: CompTIA CNVP, year: 2024 }
+
+- duration: { en: 1 year, fr: 1 an }
+  role: { en: Cybersecurity project manager, fr: Chef de projet cybersécurité }
+  contract: { en: Fixed-term, fr: CDD }
+  degree: { en: Engineering degree, fr: Diplôme d'ingénieur }
+  milestones:
+    - { name: ISO/IEC 27001 Implementer, year: 2025 }
+    - { name: OSCP, year: 2026 }
+    - { name: OSCP+, year: 2026 }
+
+- duration: { en: Since October 2026, fr: Depuis octobre 2026 }
+  role: { en: Pentest and GRC consultant, fr: Consultant pentest et GRC }
+  contract: { en: Permanent, fr: CDI }
+  current: true
+  milestones:
+    - { name: COAE, pending: true }
+    - { name: CRTO, pending: true }
+    - { name: ISO/IEC 42001, pending: true }
