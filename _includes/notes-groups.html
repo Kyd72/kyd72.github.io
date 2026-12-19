@@ -1,48 +1,30 @@
 {% comment %}
-  Sections of the Notes tab, from _data/notes.yml.
-  A section lists the posts whose first category is its `category`; its topics
-  list the posts that also carry the topic category. Empty ones show "Coming soon".
+  Entry cards of the Notes tab, one per section of _data/notes.yml.
+  Each card links to the section page (/notes/<slug>/) and shows how many notes it holds.
   The output is put on one line: indented HTML would be read as a code block by Markdown.
 {% endcomment %}
 {% capture notes_html %}
 {% assign lang = site.active_lang | default: 'en' %}
 {% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
-{% for group in site.data.notes %}
-  {% assign text = group[lang] | default: group.en %}
-  {% assign group_posts = site.posts | where_exp: 'post', 'post.categories contains group.category' %}
-  <h2 id="{{ group.category | slugify }}" class="notes-group-title">
-    {{ text.title }}
-    {% if group_posts.size == 0 %}<span class="topic-status">{{ t.notes_soon }}</span>{% endif %}
-  </h2>
-  <p>{{ text.description }}</p>
-  {% if group.topics %}
-    <ul class="topic-grid">
-      {% for topic in group.topics %}
-        {% assign topic_text = topic[lang] | default: topic.en %}
-        {% assign topic_posts = group_posts | where_exp: 'post', 'post.categories contains topic.category' %}
-        <li class="topic-card{% if topic_posts.size == 0 %} topic-pending{% endif %}">
-          <span class="topic-head">
-            <i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i>
-            <span class="topic-title">{{ topic_text.title }}</span>
-          </span>
-          <span class="topic-desc">{{ topic_text.description }}</span>
-          {% if topic_posts.size > 0 %}
-            <ul class="topic-posts">
-              {% for post in topic_posts %}
-                <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-              {% endfor %}
-            </ul>
-          {% endif %}
-        </li>
-      {% endfor %}
-    </ul>
-  {% elsif group_posts.size > 0 %}
-    <ul>
-      {% for post in group_posts %}
-        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-      {% endfor %}
-    </ul>
-  {% endif %}
-{% endfor %}
+<ul class="topic-grid">
+  {% for group in site.data.notes %}
+    {% assign text = group[lang] | default: group.en %}
+    {% assign group_posts = site.posts | where_exp: 'post', 'post.categories contains group.category' %}
+    <li>
+      <a class="topic-card hub-card" href="{{ '/notes/' | append: group.slug | append: '/' | relative_url }}">
+        <span class="topic-head">
+          <i class="{{ group.icon }} fa-fw" aria-hidden="true"></i>
+          <span class="topic-title">{{ text.title }}</span>
+          <span class="topic-status">{% if group_posts.size == 0 %}{{ t.notes_soon }}{% elsif group_posts.size == 1 %}{{ t.notes_one }}{% else %}{{ group_posts.size }} {{ t.notes_many }}{% endif %}</span>
+        </span>
+        <span class="topic-desc">{{ text.description }}</span>
+        {% if group.topics %}
+          <span class="hub-topics">{% for topic in group.topics %}{% assign tt = topic[lang] | default: topic.en %}{{ tt.title }}{% unless forloop.last %} · {% endunless %}{% endfor %}</span>
+        {% endif %}
+        <span class="hub-more">{{ t.hub_open }} <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>
 {% endcapture %}
 <div class="notes-groups" markdown="0">{{ notes_html | strip_newlines | strip }}</div>

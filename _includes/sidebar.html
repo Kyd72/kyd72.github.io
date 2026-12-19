@@ -1,4 +1,5 @@
-<!-- The Side Bar (copied from jekyll-theme-chirpy 7.6, with a localized tagline, the certifications held and a language switch) -->
+<!-- The Side Bar (copied from jekyll-theme-chirpy 7.6, with a localized tagline, the certifications held, a language switch,
+     and a tab that stays highlighted on its sub-pages) -->
 
 <aside aria-label="Sidebar" id="sidebar" class="d-flex flex-column align-items-end">
   <header class="profile-wrapper">
@@ -36,7 +37,8 @@
       </li>
       <!-- the real tabs -->
       {% for tab in site.tabs %}
-        <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}">
+        {% assign tab_prefix = page.url | slice: 0, tab.url.size %}
+        <li class="nav-item{% if tab_prefix == tab.url %}{{ " active" }}{% endif %}">
           <a href="{{ tab.url | relative_url }}" class="nav-link">
             <i class="fa-fw {{ tab.icon }}"></i>
             {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}

@@ -31,7 +31,7 @@ Cybersecurity and its certifications have always let me set goals and steer my p
 ## What you will find here
 
 - **[Notes](/notes/)**: AI security (technical audit and governance), and the methods from my OSCP, CRTO and COAE preparation.
-- **tmd5-0**: the design of my pentest orchestrator, where an AI model drives the tools but never sees real client data. Start with the [Projects](/projects/) page.
+- **tmd5-0**: the design of my pentest orchestrator, where an AI model drives the tools but never sees real client data. Start with [its page](/projects/tmd5-0/).
 - **AI and offensive security**: what works, what breaks, and how to keep an AI agent under control during an engagement.
 
 ## Certifications

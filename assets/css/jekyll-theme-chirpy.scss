@@ -211,6 +211,65 @@
   }
 }
 
+/* Notes and Projects tabs: entry cards that link to a page */
+.content ul.topic-grid > li:not(.topic-card) {
+  display: flex;
+  padding: 0;
+}
+
+.content a.hub-card {
+  flex: 1;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--tag-border);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--link-color);
+    color: inherit;
+  }
+
+  .topic-status {
+    border-style: solid;
+  }
+
+  .hub-topics {
+    font-size: 0.8rem;
+    color: var(--text-muted-color);
+  }
+
+  .hub-more {
+    margin-top: auto;
+    padding-top: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--link-color);
+  }
+}
+
+.content a.hub-back {
+  font-size: 0.9rem;
+  border-bottom: none;
+}
+
+.notes-group-title i {
+  font-size: 0.85em;
+  color: var(--link-color);
+}
+
+.content ul.notes-list {
+  li {
+    margin-bottom: 0.35rem;
+  }
+
+  .notes-list-desc {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--text-muted-color);
+  }
+}
+
 /* Projects tab: tmd5-0 architecture diagram */
 .flow {
   margin: 1.25rem 0 1.5rem;
@@ -358,7 +417,7 @@
   svg {
     display: block;
     width: 100%;
-    min-width: 46rem;
+    min-width: 40rem;
     height: auto;
     font-family: inherit;
   }
@@ -409,8 +468,13 @@
       fill: var(--main-bg);
     }
 
-    .career-b-1 { fill: rgb(60 130 230 / 24%); }
-    .career-b-2 { fill: rgb(60 130 230 / 46%); }
+    .career-start {
+      text-anchor: start;
+    }
+
+    .career-b-0 { fill: rgb(60 130 230 / 16%); }
+    .career-b-1 { fill: rgb(60 130 230 / 30%); }
+    .career-b-2 { fill: rgb(60 130 230 / 48%); }
     .career-b-3 { fill: url(#career-open); }
   }
 
@@ -432,6 +496,24 @@
 
   .career-labels text {
     text-anchor: middle;
+  }
+
+  .career-degrees {
+    circle {
+      fill: var(--main-bg);
+      stroke: var(--text-color);
+      stroke-width: 2.5;
+    }
+
+    text {
+      font-size: 12.5px;
+      font-weight: 700;
+      fill: var(--text-color);
+    }
+
+    .career-deg-end {
+      text-anchor: end;
+    }
   }
 
   .career-cert {

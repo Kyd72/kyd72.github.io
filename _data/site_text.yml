@@ -1,5 +1,5 @@
 # Text of the site that changes with the language
-# (used by _includes/sidebar.html, certifications.html and notes-groups.html).
+# (used by _includes/sidebar.html, certifications.html, notes-*.html and projects-list.html).
 en:
   tagline: Offensive security, governance and AI security
   switch_label: Lire en français
@@ -7,6 +7,12 @@ en:
   cert_in_progress: In progress
   cert_verify: Verify
   notes_soon: Coming soon
+  notes_one: 1 note
+  notes_many: notes
+  notes_back: All notes
+  notes_empty: No note is published in this section yet.
+  hub_open: Open
+  projects_back: All projects
 fr:
   tagline: Sécurité offensive, gouvernance et sécurité de l'IA
   switch_label: Read in English
@@ -14,3 +20,9 @@ fr:
   cert_in_progress: En cours
   cert_verify: Vérifier
   notes_soon: À venir
+  notes_one: 1 note
+  notes_many: notes
+  notes_back: Toutes les notes
+  notes_empty: Aucune note n'est encore publiée dans cette section.
+  hub_open: Ouvrir
+  projects_back: Tous les projets

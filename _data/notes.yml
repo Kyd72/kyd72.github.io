@@ -1,7 +1,11 @@
-# Sections of the Notes tab (_includes/notes-groups.html).
+# Sections of the notes. The Notes tab shows one card per section
+# (_includes/notes-groups.html); each section has its own page at /notes/<slug>/
+# (pages/notes/, rendered by _includes/notes-section.html).
 #
 #   category: first category of the posts of this section
 #             (same English name in both language versions of a post)
+#   slug:     last part of the URL of the section page
+#   icon:     Font Awesome icon of the section card
 #   en / fr:  title and description
 #   topics:   optional. Each topic has a `category` (second category of its posts),
 #             a Font Awesome `icon`, and a title and description in en / fr.
@@ -10,6 +14,8 @@
 # published, then it lists those posts.
 
 - category: AI Security
+  slug: ai-security
+  icon: fas fa-brain
   en:
     title: AI security
     description: Auditing and governing systems built on AI models. This is my specialization.
@@ -35,6 +41,8 @@
         description: Encadrer l'usage de l'IA dans une organisation avec l'analyse de risques, des règles et des preuves, en s'appuyant sur ISO/IEC 42001.
 
 - category: OSCP Notes
+  slug: oscp
+  icon: fas fa-flag
   en:
     title: OSCP
     description: The methods and cheat sheets I built while preparing the OSCP, organized by topic.
@@ -76,6 +84,8 @@
         description: Atteindre les réseaux internes à travers une machine compromise, avec des tunnels et de la redirection de ports.
 
 - category: CRTO Notes
+  slug: crto
+  icon: fas fa-chess-knight
   en:
     title: CRTO
     description: Red team operations, noted down while I prepare the CRTO (Certified Red Team Operator).
@@ -84,6 +94,8 @@
     description: Les opérations red team, notées pendant ma préparation au CRTO (Certified Red Team Operator).
 
 - category: COAE Notes
+  slug: coae
+  icon: fas fa-robot
   en:
     title: COAE
     description: Offensive security applied to AI systems, noted down while I prepare the Hack The Box COAE (Certified Offensive AI Expert).

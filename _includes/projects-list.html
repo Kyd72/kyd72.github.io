@@ -1,0 +1,26 @@
+{% comment %}
+  Entry cards of the Projects tab, one per project of _data/projects.yml.
+  Each card links to the project page (/projects/<slug>/).
+  The output is put on one line: indented HTML would be read as a code block by Markdown.
+{% endcomment %}
+{% capture projects_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+<ul class="topic-grid">
+  {% for project in site.data.projects %}
+    {% assign text = project[lang] | default: project.en %}
+    <li>
+      <a class="topic-card hub-card" href="{{ '/projects/' | append: project.slug | append: '/' | relative_url }}">
+        <span class="topic-head">
+          <i class="{{ project.icon }} fa-fw" aria-hidden="true"></i>
+          <span class="topic-title">{{ text.title }}</span>
+        </span>
+        <span class="topic-desc">{{ text.description }}</span>
+        <span class="hub-topics">{{ text.status }}</span>
+        <span class="hub-more">{{ t.hub_open }} <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>
+{% endcapture %}
+<div class="projects-list" markdown="0">{{ projects_html | strip_newlines | strip }}</div>

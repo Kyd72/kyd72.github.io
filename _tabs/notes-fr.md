@@ -8,8 +8,10 @@ order: 2
 
 Mes notes de travail, réécrites pour servir à quelqu'un d'autre : quand utiliser une technique, les commandes, son fonctionnement et les erreurs habituelles.
 
-> Cette section est en préparation. Aucune note n'est encore publiée : chaque partie ci-dessous se remplira à mesure que je mets mes notes au propre.
+> Cette section est en préparation. Aucune note n'est encore publiée : chaque section ci-dessous se remplira à mesure que je mets mes notes au propre.
 {: .prompt-info }
+
+## Sections
 
 {% include notes-groups.html %}
 

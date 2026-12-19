@@ -1,0 +1,44 @@
+{% comment %}
+  Content of a section page of the notes (pages/notes/). Usage:
+    {% include notes-section.html category="OSCP Notes" %}
+  Lists the posts whose first category is the section's, grouped by topic when
+  the section has topics in _data/notes.yml. Empty parts show "Coming soon".
+  The output is put on one line: indented HTML would be read as a code block by Markdown.
+{% endcomment %}
+{% capture section_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% assign group = site.data.notes | where: 'category', include.category | first %}
+{% assign text = group[lang] | default: group.en %}
+{% assign group_posts = site.posts | where_exp: 'post', 'post.categories contains group.category' %}
+<p><a class="hub-back" href="{{ '/notes/' | relative_url }}"><i class="fas fa-arrow-left fa-xs" aria-hidden="true"></i> {{ t.notes_back }}</a></p>
+<p>{{ text.description }}</p>
+{% if group_posts.size == 0 %}
+  <blockquote class="prompt-info"><p>{{ t.notes_empty }}</p></blockquote>
+{% endif %}
+{% if group.topics %}
+  {% for topic in group.topics %}
+    {% assign topic_text = topic[lang] | default: topic.en %}
+    {% assign topic_posts = group_posts | where_exp: 'post', 'post.categories contains topic.category' %}
+    <h2 id="{{ topic.category | slugify }}" class="notes-group-title">
+      <i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i>{{ topic_text.title }}
+      {% if topic_posts.size == 0 %}<span class="topic-status">{{ t.notes_soon }}</span>{% endif %}
+    </h2>
+    <p>{{ topic_text.description }}</p>
+    {% if topic_posts.size > 0 %}
+      <ul class="notes-list">
+        {% for post in topic_posts %}
+          <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<span class="notes-list-desc">{{ post.description }}</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
+{% elsif group_posts.size > 0 %}
+  <ul class="notes-list">
+    {% for post in group_posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<span class="notes-list-desc">{{ post.description }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+{% endif %}
+{% endcapture %}
+<div class="notes-section" markdown="0">{{ section_html | strip_newlines | strip }}</div>

@@ -1,0 +1,17 @@
+# Projects, shown as cards on the Projects tab (_includes/projects-list.html).
+# Each project has its own page at /projects/<slug>/ (pages/projects/).
+#
+#   slug:   last part of the URL of the project page
+#   icon:   Font Awesome icon
+#   en/fr:  title, one-line description and status
+
+- slug: tmd5-0
+  icon: fas fa-terminal
+  en:
+    title: tmd5-0
+    description: A pentest orchestrator where an AI model drives real tools but only ever sees tokens, never the client's data.
+    status: Private repository, public release in preparation
+  fr:
+    title: tmd5-0
+    description: Un orchestrateur de pentest où un modèle d'IA pilote de vrais outils en ne voyant que des jetons, jamais les données du client.
+    status: Dépôt privé, publication en préparation

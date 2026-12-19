@@ -32,7 +32,7 @@ La cybersécurité et ses certifications m'ont toujours permis de me fixer des o
 ## Ce que vous trouverez ici
 
 - **[Notes](/notes/)** : la sécurité de l'IA (audit technique et gouvernance), et les méthodes issues de ma préparation à l'OSCP, au CRTO et au COAE.
-- **tmd5-0** : la conception de mon orchestrateur de pentest, où un modèle d'IA pilote les outils sans jamais voir les données réelles du client. Commencez par la page [Projets](/projects/).
+- **tmd5-0** : la conception de mon orchestrateur de pentest, où un modèle d'IA pilote les outils sans jamais voir les données réelles du client. Commencez par [sa page](/projects/tmd5-0/).
 - **IA et sécurité offensive** : ce qui marche, ce qui casse, et comment garder un agent IA sous contrôle pendant une mission.
 
 ## Certifications
