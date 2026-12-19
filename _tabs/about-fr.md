@@ -6,7 +6,7 @@ icon: fas fa-info-circle
 order: 6
 ---
 
-Je suis **Francky Accrombessi**, ingénieur cybersécurité à Toulouse.
+Je suis **Francky Accrombessi**, ingénieur cybersécurité.
 
 Mon profil couvre les deux versants du métier. Je sais attaquer un système pour en montrer les failles, et je sais construire le cadre qui permet à une organisation de les corriger dans le bon ordre. Aujourd'hui, je mets ces deux compétences au service d'un même sujet : **la sécurité de l'intelligence artificielle**.
 

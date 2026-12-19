@@ -19,7 +19,7 @@ title: Francky Accrombessi # the main title
 tagline: Offensive security, governance and AI security # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Notes and projects from Francky Accrombessi, cybersecurity engineer in Toulouse:
+  Notes and projects from Francky Accrombessi, cybersecurity engineer:
   offensive security, governance and AI security, OSCP study notes, and tmd5-0,
   a pentest orchestrator where the AI model never sees real data.
 
