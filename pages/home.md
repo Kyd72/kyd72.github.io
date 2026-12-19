@@ -1,8 +1,8 @@
 ---
 lang: en
-# the default layout is 'page'
-icon: fas fa-info-circle
-order: 6
+layout: page
+title: About
+permalink: /
 ---
 
 I'm **Francky Accrombessi**, a cybersecurity engineer with nearly 5 years of experience, including 3 in cybersecurity.

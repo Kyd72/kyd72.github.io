@@ -3,7 +3,7 @@ lang: fr
 title: Notes
 permalink: /notes/
 icon: fas fa-book-open
-order: 2
+order: 1
 ---
 
 Mes notes de travail, réécrites pour servir à quelqu'un d'autre : quand utiliser une technique, les commandes, son fonctionnement et les erreurs habituelles.

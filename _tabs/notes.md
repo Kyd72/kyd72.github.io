@@ -2,7 +2,7 @@
 lang: en
 title: Notes
 icon: fas fa-book-open
-order: 2
+order: 1
 ---
 
 My working notes, rewritten so that they are useful to someone else: when to use a technique, the commands, how it works and the usual mistakes.

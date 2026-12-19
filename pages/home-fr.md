@@ -1,9 +1,8 @@
 ---
 lang: fr
+layout: page
 title: À propos
-permalink: /about/
-icon: fas fa-info-circle
-order: 6
+permalink: /
 ---
 
 Je suis **Francky Accrombessi**, ingénieur cybersécurité, avec près de 5 ans d'expérience dont 3 en cybersécurité.
