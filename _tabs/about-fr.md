@@ -25,7 +25,7 @@ Avoir les deux profils me permet de transformer une vulnérabilité en une déci
 
 ## Mon parcours
 
-Je viens du génie biomédical, pas de l'informatique. La cybersécurité et ses certifications m'ont toujours permis de me fixer des objectifs et de piloter mon parcours : chacune m'a donné une cible précise, une échéance et une preuve à l'arrivée.
+La cybersécurité et ses certifications m'ont toujours permis de me fixer des objectifs et de piloter mon parcours : chacune m'a donné une cible précise, une échéance et une preuve à l'arrivée.
 
 {% include career-timeline.html %}
 

@@ -24,7 +24,7 @@ Having both profiles lets me turn a vulnerability into a decision that managemen
 
 ## My path
 
-I come from biomedical engineering, not from computer science. Cybersecurity and its certifications have always let me set goals and steer my path: each one gave me a precise target, a deadline and a proof at the end.
+Cybersecurity and its certifications have always let me set goals and steer my path: each one gave me a precise target, a deadline and a proof at the end.
 
 {% include career-timeline.html %}
 
