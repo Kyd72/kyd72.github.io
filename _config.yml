@@ -36,12 +36,12 @@ social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Francky Accrombessi
-  email: # left empty on purpose (no public email)
+  email: admin@truemd5.cc
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
     - https://github.com/Kyd72
-    # - https://www.linkedin.com/in/<your-handle> # add your LinkedIn URL here
+    - https://www.linkedin.com/in/franckyaccro/
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
@@ -218,6 +218,7 @@ compress_html:
     envs: [development]
 
 exclude:
+  - CLAUDE.md
   - "*.gem"
   - "*.gemspec"
   - docs
@@ -236,3 +237,12 @@ jekyll-archives:
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/
+
+# ------------ Bilingual site (jekyll-polyglot) ------------
+# English is the default language and is served at the root.
+# French is served under /fr/. A page or post that has no French
+# version falls back to its English version.
+languages: ["en", "fr"]
+default_lang: "en"
+exclude_from_localization: ["assets", "app.js", "sw.js", "unregister.js", "manifest.json", "robots.txt", "sitemap.xml"]
+parallel_localization: false

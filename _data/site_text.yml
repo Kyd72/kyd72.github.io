@@ -1,0 +1,7 @@
+# Text of the site that changes with the language (used by _includes/sidebar.html).
+en:
+  tagline: Offensive security, AI-assisted pentesting and the tools I build
+  switch_label: Lire en français
+fr:
+  tagline: Sécurité offensive, pentest assisté par IA et les outils que je développe
+  switch_label: Read in English
