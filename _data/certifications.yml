@@ -24,21 +24,21 @@
   image: /assets/img/certs/oscp-plus.png
   url: https://credentials.offsec.com/1f7b61fd-c64e-4f27-bf42-85ac3e8f78e5
 
-- short: PenTest+
+- short: CompTIA PenTest+
   name: CompTIA PenTest+
   issuer: CompTIA
   status: held
   image: /assets/img/certs/pentest-plus.png
   url: https://www.credly.com/badges/69dedc34-a9d3-418b-be90-051db29c1764/public_url
 
-- short: Security+
+- short: CompTIA Security+
   name: CompTIA Security+
   issuer: CompTIA
   status: held
   image: /assets/img/certs/security-plus.png
   url: https://www.credly.com/badges/98aea141-fde4-49d4-b1b7-cea3003b1e61/public_url
 
-- short: CNVP
+- short: CompTIA CNVP
   name: CompTIA Network Vulnerability Assessment Professional
   issuer: CompTIA
   status: held
