@@ -5,7 +5,7 @@ title: About
 permalink: /
 ---
 
-I'm **Francky Accrombessi**, a cybersecurity engineer with nearly 5 years of experience, including 3 in cybersecurity.
+I'm **Francky Accrombessi**, a cybersecurity engineer with more than 5 years of experience, including 3 in cybersecurity.
 
 My profile covers both sides of the job. I know how to attack a system to show where it breaks, and I know how to build the framework that lets an organization fix it in the right order. Today I apply both to one subject: **the security of artificial intelligence**.
 
