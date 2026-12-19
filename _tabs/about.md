@@ -1,4 +1,5 @@
 ---
+lang: en
 # the default layout is 'page'
 icon: fas fa-info-circle
 order: 5
@@ -26,7 +27,7 @@ I am also a verified professional in Anthropic's Cyber Verification Program.
 
 ## Contact
 
-The best way to reach me is through [GitHub](https://github.com/Kyd72).
+You can reach me on [LinkedIn](https://www.linkedin.com/in/franckyaccro/), on [GitHub](https://github.com/Kyd72), or by email with the icon at the bottom of the menu.
 
 > Everything published here is for education and authorized security testing only. I never publish client data, exam content, or solutions to certification labs.
 {: .prompt-info }

@@ -3,10 +3,13 @@
 - type: github
   icon: "fab fa-github"
 
-# Uncomment after adding your LinkedIn URL below.
-# - type: linkedin
-#   icon: "fab fa-linkedin"
-#   url: "https://www.linkedin.com/in/<your-handle>"
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/franckyaccro/"
+
+- type: email
+  icon: "fas fa-envelope"
+  noblank: true # open link in current tab
 
 - type: rss
   icon: "fas fa-rss"

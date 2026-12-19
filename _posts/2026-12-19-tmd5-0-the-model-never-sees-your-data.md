@@ -1,4 +1,5 @@
 ---
+lang: en
 title: "tmd5-0: the model never sees your data"
 date: 2026-12-19 09:00:00 +0100
 categories: [tmd5-0, Design]
