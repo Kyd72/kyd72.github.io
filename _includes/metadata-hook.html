@@ -1,2 +1,9 @@
 <!-- Alternate language links for search engines (jekyll-polyglot) -->
 {% I18n_Headers %}
+
+{% if page.url == '/' %}
+  <!-- Home page: no breadcrumb above the title, so less space is needed -->
+  <style>
+    main h1.dynamic-title { margin-top: 0.5rem; }
+  </style>
+{% endif %}

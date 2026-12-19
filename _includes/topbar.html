@@ -9,8 +9,7 @@
       {% assign paths = page.url | split: '/' %}
 
       {% if paths.size == 0 %}
-        <!-- index page -->
-        <span>{{ site.data.locales[include.lang].tabs.home | capitalize }}</span>
+        <!-- home page: no breadcrumb -->
 
       {% else %}
         {% for item in paths %}
