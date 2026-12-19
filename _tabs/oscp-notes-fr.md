@@ -17,7 +17,7 @@ Ce sont les méthodes et les fiches que j'ai construites en préparant l'OSCP, r
 
 ## Ce que sont ces notes, et ce qu'elles ne sont pas
 
-- Ce sont des **méthodes** : des techniques générales, expliquées pour être réutilisées sur vos propres cibles.
+- Ce sont des **méthodes** : des techniques générales, expliquées et testées sur mon lab personnel et sur des labs Hack The Box.
 - Elles ne contiennent **aucun contenu d'examen**, aucune solution d'exercice PEN-200 et aucun pas-à-pas de machine de lab.
 - Elles servent uniquement à la formation et aux tests de sécurité autorisés.
 

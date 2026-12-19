@@ -16,7 +16,7 @@ These are the methods and cheat sheets I built while preparing the OSCP, rewritt
 
 ## What these notes are, and are not
 
-- They are **methods**: general techniques, explained so that you can reuse them on your own targets.
+- They are **methods**: general techniques, explained and tested on my own lab and on Hack The Box labs.
 - They contain **no exam content**, no solutions to PEN-200 exercises and no walkthroughs of lab machines.
 - They are for education and authorized security testing only.
 
