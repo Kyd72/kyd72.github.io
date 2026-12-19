@@ -17,6 +17,13 @@
         <span class="career-duration">{{ step.duration[lang] | default: step.duration.en }}</span>
         <span class="career-role">{{ step.role[lang] | default: step.role.en }}</span>
         <span class="career-contract">{{ step.contract[lang] | default: step.contract.en }}</span>
+        {% if step.context %}
+          {% assign stake_key = 'stake_' | append: lang %}
+          <div class="career-context">
+            <span class="career-context-place"><i class="fas fa-hospital" aria-hidden="true"></i>{{ step.context[lang] | default: step.context.en }}</span>
+            <span class="career-context-stake">{{ step.context[stake_key] | default: step.context.stake_en }}</span>
+          </div>
+        {% endif %}
         {% for goal in step.goals %}
           <div class="career-goal{% if goal.pending %} career-pending{% endif %}">
             <span class="career-goal-label">{{ goal[lang] | default: goal.en }}</span>

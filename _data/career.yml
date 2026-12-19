@@ -5,6 +5,8 @@
 #   duration:  en / fr, shown first
 #   role:      en / fr, the job title
 #   contract:  en / fr, shown small
+#   context:   optional, where the job took place, without naming the employer:
+#              place (en / fr) and what makes it critical (stake_en / stake_fr)
 #   current:   true for the position held today
 #   goals:     what the certifications of the step were for: a label (en / fr)
 #              and the certifications that prove it (name, year);
@@ -19,6 +21,11 @@
   duration: { en: 2 years, fr: 2 ans }
   role: { en: Assistant CISO, fr: Assistant RSSI }
   contract: { en: Work-study, fr: Alternance }
+  context:
+    en: Major university hospital in France
+    fr: Grand CHU en France
+    stake_en: Highly critical environment, where availability is a matter of patient care
+    stake_fr: Environnement très critique, où la disponibilité touche directement les soins
   goals:
     - en: Security fundamentals
       fr: Fondamentaux de la sécurité
@@ -35,6 +42,11 @@
   duration: { en: 1 year, fr: 1 an }
   role: { en: Cybersecurity project manager, fr: Chef de projet cybersécurité }
   contract: { en: Fixed-term, fr: CDD }
+  context:
+    en: Regional healthcare organisation in France
+    fr: Acteur régional de santé en France
+    stake_en: Health information systems across a large region
+    stake_fr: Systèmes d'information de santé à l'échelle d'une grande région
   goals:
     - en: Security governance
       fr: Gouvernance de la sécurité
