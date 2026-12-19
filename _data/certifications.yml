@@ -10,39 +10,46 @@
 #   url:     optional, public verification link (Credly, Accredible, ...)
 
 - short: OSCP
-  name: Offensive Security Certified Professional
+  name: OffSec Certified Professional
   issuer: OffSec
   status: held
+  image: /assets/img/certs/oscp.png
 
 - short: OSCP+
-  name: OffSec Certified Professional+
+  name: OffSec Certified Professional Plus
   issuer: OffSec
   status: held
+  image: /assets/img/certs/oscp-plus.png
 
 - short: PenTest+
   name: CompTIA PenTest+
   issuer: CompTIA
   status: held
+  image: /assets/img/certs/pentest-plus.png
 
 - short: Security+
   name: CompTIA Security+
   issuer: CompTIA
   status: held
+  image: /assets/img/certs/security-plus.png
 
 - short: CNVP
   name: CompTIA Network Vulnerability Assessment Professional
   issuer: CompTIA
   status: held
+  image: /assets/img/certs/cnvp.png
 
 - short: CC
   name: Certified in Cybersecurity
   issuer: ISC2
   status: held
+  image: /assets/img/certs/isc2-cc.png
 
 - short: ISO 27001
   name: ISO/IEC 27001:2022 Implementer
-  issuer: LSTI
+  issuer: LSTI (Apave)
   status: held
+  image: /assets/img/certs/iso-27001-implementer.png
 
 - short: CRTO
   name: Certified Red Team Operator

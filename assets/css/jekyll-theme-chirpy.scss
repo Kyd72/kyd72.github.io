@@ -66,6 +66,13 @@
     object-fit: contain;
   }
 
+  /* official badges are drawn on white: keep a white tile behind them in dark mode */
+  img.cert-badge {
+    padding: 0.25rem;
+    border-radius: 0.6rem;
+    background: white;
+  }
+
   .cert-tile {
     display: flex;
     align-items: center;
