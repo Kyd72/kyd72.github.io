@@ -3,6 +3,7 @@
     {% include notes-section.html category="OSCP Notes" %}
   Lists the posts whose first category is the section's, grouped by topic when
   the section has topics in _data/notes.yml. Empty parts show "Coming soon".
+  With show_tags, each post is followed by its tags.
   The output is put on one line: indented HTML would be read as a code block by Markdown.
 {% endcomment %}
 {% capture section_html %}
@@ -28,7 +29,7 @@
     {% if topic_posts.size > 0 %}
       <ul class="notes-list">
         {% for post in topic_posts %}
-          <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<span class="notes-list-desc">{{ post.description }}</span>{% endif %}</li>
+          <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if group.show_tags and post.tags.size > 0 %}<span class="notes-list-tags">{% for tag in post.tags %}<a class="post-tag" href="{{ tag | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{{ tag }}</a>{% endfor %}</span>{% endif %}{% if post.description %}<span class="notes-list-desc">{{ post.description }}</span>{% endif %}</li>
         {% endfor %}
       </ul>
     {% endif %}
@@ -36,7 +37,7 @@
 {% elsif group_posts.size > 0 %}
   <ul class="notes-list">
     {% for post in group_posts %}
-      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<span class="notes-list-desc">{{ post.description }}</span>{% endif %}</li>
+      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if group.show_tags and post.tags.size > 0 %}<span class="notes-list-tags">{% for tag in post.tags %}<a class="post-tag" href="{{ tag | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{{ tag }}</a>{% endfor %}</span>{% endif %}{% if post.description %}<span class="notes-list-desc">{{ post.description }}</span>{% endif %}</li>
     {% endfor %}
   </ul>
 {% endif %}

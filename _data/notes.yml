@@ -7,6 +7,7 @@
 #   slug:     last part of the URL of the section page
 #   icon:     Font Awesome icon of the section card
 #   en / fr:  title and description
+#   show_tags: optional, true to show the tags of each post next to its title
 #   topics:   optional. Each topic has a `category` (second category of its posts),
 #             a Font Awesome `icon`, and a title and description in en / fr.
 #
@@ -102,3 +103,39 @@
   fr:
     title: COAE
     description: La sécurité offensive appliquée aux systèmes d'IA, notée pendant ma préparation au COAE de Hack The Box (Certified Offensive AI Expert).
+
+- category: Walkthroughs
+  slug: walkthroughs
+  icon: fas fa-shoe-prints
+  show_tags: true
+  en:
+    title: Walkthroughs
+    description: Step-by-step write-ups of machines I solved, published only when the platform allows it. Tags tell which track a machine trains for (OSCP, CRTO, COAE, AI security).
+  fr:
+    title: Walkthroughs
+    description: Le pas-à-pas des machines que j'ai résolues, publié uniquement quand la plateforme l'autorise. Les tags indiquent à quel parcours la machine prépare (OSCP, CRTO, COAE, sécurité de l'IA).
+  topics:
+    - category: Hack The Box
+      icon: fas fa-cube
+      en:
+        title: Hack The Box
+        description: Machines and challenges from Hack The Box, once their write-ups are allowed.
+      fr:
+        title: Hack The Box
+        description: Machines et challenges Hack The Box, une fois leur publication autorisée.
+    - category: TryHackMe
+      icon: fas fa-cloud
+      en:
+        title: TryHackMe
+        description: Rooms from TryHackMe.
+      fr:
+        title: TryHackMe
+        description: Rooms TryHackMe.
+    - category: Other Platforms
+      icon: fas fa-server
+      en:
+        title: Other platforms
+        description: Machines from other platforms and from my own lab.
+      fr:
+        title: Autres plateformes
+        description: Machines d'autres plateformes et de mon lab personnel.

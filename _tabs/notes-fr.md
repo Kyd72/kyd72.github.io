@@ -17,8 +17,9 @@ Mes notes de travail, réécrites pour servir à quelqu'un d'autre : quand utili
 
 ## Ce que sont ces notes, et ce qu'elles ne sont pas
 
-- Ce sont des **méthodes** : des techniques générales. Les techniques offensives sont testées sur mon lab personnel et sur des labs Hack The Box.
-- Elles ne contiennent **aucun contenu d'examen** (OSCP, CRTO, COAE ou autre), aucune solution d'exercice de formation et aucun pas-à-pas de machine de lab.
+- Les notes sont des **méthodes** : des techniques générales. Les techniques offensives sont testées sur mon lab personnel et sur des labs Hack The Box.
+- Les **walkthroughs** ne portent que sur des machines dont la plateforme autorise la publication (par exemple, les machines Hack The Box retirées).
+- Rien ici ne contient de **contenu d'examen** (OSCP, CRTO, COAE ou autre), de solution d'exercice de formation ni de pas-à-pas de lab de formation.
 - Elles servent uniquement à la formation et aux tests de sécurité autorisés.
 
 ## Comment une note est construite

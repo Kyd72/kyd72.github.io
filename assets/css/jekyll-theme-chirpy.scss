@@ -656,3 +656,28 @@
     }
   }
 }
+
+/* Notes: tags next to a post title (walkthroughs) */
+.notes-list .notes-list-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+
+  a.post-tag {
+    margin: 0;
+    padding: 0.05rem 0.5rem;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    border: 1px solid var(--btn-border-color);
+    border-radius: 0.8rem;
+    color: var(--text-muted-color);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--link-color);
+      border-color: var(--link-color);
+    }
+  }
+}

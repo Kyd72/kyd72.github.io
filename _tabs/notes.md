@@ -16,8 +16,9 @@ My working notes, rewritten so that they are useful to someone else: when to use
 
 ## What these notes are, and are not
 
-- They are **methods**: general techniques. The offensive ones are tested on my own lab and on Hack The Box labs.
-- They contain **no exam content** (OSCP, CRTO, COAE or any other), no solutions to course exercises and no walkthroughs of lab machines.
+- The notes are **methods**: general techniques. The offensive ones are tested on my own lab and on Hack The Box labs.
+- The **walkthroughs** cover only machines whose platform allows write-ups (for example, retired Hack The Box machines).
+- Nothing here contains **exam content** (OSCP, CRTO, COAE or any other), solutions to course exercises or walkthroughs of course labs.
 - They are for education and authorized security testing only.
 
 ## How a note is built
