@@ -710,6 +710,10 @@ $tm-sans: 'IBM Plex Sans', 'Source Sans Pro', 'Microsoft Yahei', sans-serif;
   --toc-highlight: #047857;
   --checkbox-checked-color: #047857;
   --tag-border: #d5dde4;
+  --avatar-bg: #e9eef2;
+  --sidebar-btn-color: #4b5763;
+  --btn-backtotop-color: #4b5763;
+  --avatar-border-color: #d5dde4;
 }
 
 @mixin tm-dark {
@@ -738,19 +742,24 @@ $tm-sans: 'IBM Plex Sans', 'Source Sans Pro', 'Microsoft Yahei', sans-serif;
   --tb-odd-bg: #111922;
   --tb-even-bg: #0d131a;
   --post-list-text-color: #b6c2cf;
+  --avatar-bg: #141d27;
+  --avatar-border-color: #1f2b38;
+  --sidebar-btn-color: #9aa7b5;
+  --btn-backtotop-color: #b6c2cf;
+  --btn-backtotop-border-color: #1f2b38;
 }
 
 /* light unless dark is chosen; the dark rules below come later and win when both match */
-html:root:not([data-mode='dark']) {
+html:root:not([data-bs-theme='dark']) {
   @include tm-light;
 }
 
-html:root[data-mode='dark'] {
+html:root[data-bs-theme='dark'] {
   @include tm-dark;
 }
 
 @media (prefers-color-scheme: dark) {
-  html:root:not([data-mode]) {
+  html:root:not([data-bs-theme]) {
     @include tm-dark;
   }
 }
@@ -799,6 +808,11 @@ article > header > h1::before {
 }
 
 #sidebar {
+  /* the portrait has a transparent background: the circle takes a tone close to the page */
+  #avatar {
+    background: var(--avatar-bg);
+  }
+
   .site-title {
     font-size: 1.45rem;
     font-weight: 800;
