@@ -681,3 +681,155 @@
     }
   }
 }
+
+/* ------------------------------------------------------------------
+   "Terminal" look: fonts hosted with the site, emerald accent,
+   headings in a code font. Colours are set for both modes.
+   ------------------------------------------------------------------ */
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400; font-display: swap; src: url('../fonts/jetbrains-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 700; font-display: swap; src: url('../fonts/jetbrains-mono-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 800; font-display: swap; src: url('../fonts/jetbrains-mono-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 400; font-display: swap; src: url('../fonts/ibm-plex-sans-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 400; font-style: italic; font-display: swap; src: url('../fonts/ibm-plex-sans-latin-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 600; font-display: swap; src: url('../fonts/ibm-plex-sans-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-weight: 700; font-display: swap; src: url('../fonts/ibm-plex-sans-latin-700-normal.woff2') format('woff2'); }
+
+$tm-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+$tm-sans: 'IBM Plex Sans', 'Source Sans Pro', 'Microsoft Yahei', sans-serif;
+
+@mixin tm-light {
+  --main-bg: #fbfcfd;
+  --sidebar-bg: #f1f4f6;
+  --card-bg: #ffffff;
+  --text-color: #27313b;
+  --heading-color: #0b0f14;
+  --link-color: #047857;
+  --link-underline-color: #9ad9c0;
+  --site-title-color: #0b0f14;
+  --sidebar-active-color: #047857;
+  --toc-highlight: #047857;
+  --checkbox-checked-color: #047857;
+  --tag-border: #d5dde4;
+}
+
+@mixin tm-dark {
+  --main-bg: #0b0f14;
+  --sidebar-bg: #0e141b;
+  --topbar-bg: rgb(11 15 20 / 70%);
+  --card-bg: #111922;
+  --button-bg: #111922;
+  --menu-bg: #0e141b;
+  --text-color: #b6c2cf;
+  --text-muted-color: #7d8a99;
+  --heading-color: #e6edf3;
+  --link-color: #34d399;
+  --link-underline-color: #1f7a5a;
+  --site-title-color: #e6edf3;
+  --sidebar-active-color: #34d399;
+  --sidebar-muted-color: #7d8a99;
+  --sidebar-hover-bg: #141d27;
+  --sidebar-btn-bg: #141d27;
+  --sidebar-border-color: #141d27;
+  --main-border-color: #1a2430;
+  --btn-border-color: #1f2b38;
+  --tag-border: #1f2b38;
+  --toc-highlight: #34d399;
+  --highlight-bg-color: #0e141b;
+  --tb-odd-bg: #111922;
+  --tb-even-bg: #0d131a;
+  --post-list-text-color: #b6c2cf;
+}
+
+/* light unless dark is chosen; the dark rules below come later and win when both match */
+html:root:not([data-mode='dark']) {
+  @include tm-light;
+}
+
+html:root[data-mode='dark'] {
+  @include tm-dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:root:not([data-mode]) {
+    @include tm-dark;
+  }
+}
+
+body {
+  font-family: $tm-sans;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+#sidebar .site-title,
+#topbar-title {
+  font-family: $tm-mono;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+code,
+pre,
+kbd,
+.highlight,
+#breadcrumb,
+#sidebar .nav-link span,
+#sidebar .sidebar-certs,
+.career-duration,
+.career-marker,
+.career-cert,
+.cert-card .cert-status {
+  font-family: $tm-mono;
+}
+
+/* headings written the way they are typed */
+h1.dynamic-title::before,
+article > header > h1::before {
+  content: '> ';
+  color: var(--link-color);
+}
+
+.content > h2::before,
+.content > .notes-section > h2::before {
+  content: '## ';
+  color: var(--link-color);
+}
+
+#sidebar {
+  .site-title {
+    font-size: 1.45rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+  }
+
+  .nav-link span {
+    font-size: 0.82rem;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-item.active .nav-link {
+    border-left: 2px solid var(--link-color);
+    border-radius: 0 0.4rem 0.4rem 0;
+  }
+
+  /* the code font is wider: keep the certifications inside the sidebar */
+  .sidebar-certs {
+    font-size: 0.7rem;
+
+    dt {
+      flex-basis: 3.5rem;
+      font-size: 0.62rem;
+    }
+  }
+}
+
+.career-card,
+.cert-card,
+.hub-card,
+.topic-card,
+#post-list .card {
+  border-radius: 0.3rem;
+}
