@@ -17,6 +17,10 @@ tabs:
   about: À propos
   projects: Projets
   notes: Notes
+  tools: Outils & PoC
+  # browser titles: looked up by the title of the tab in lower case
+  projets: Projets
+  outils & poc: Outils & PoC
 
 # the text displayed in the search bar & search results
 search:

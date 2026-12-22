@@ -44,7 +44,7 @@ Nothing here is optional: a change is finished only when everything that depends
 - Generated, never edited by hand: `sitemap.xml` (every page whose URL ends with `/`, in both languages), the two `search.json`, the feed, and the category, tag and archive pages. After adding a page, check it is in `_site/sitemap.xml` with its `/fr/` address; a page that must stay out sets `sitemap: false`.
 - New language: add its prefix to `sitemap_prefixes` and its `hreflang` line to `sitemap.xml`.
 - Lists that feed several places: a certification goes in `_data/certifications.yml` (About cards and sidebar) and, if it is a milestone, in `_data/career.yml`; a notes section or topic in `_data/notes.yml` plus its two pages; a project in `_data/projects.yml` plus its two pages.
-- Menu: a new tab needs its `order`, its icon and its French name in `_data/locales/fr.yml`.
+- Menu: a new tab needs its `order`, its icon and its name in `_data/locales/en.yml` and `fr.yml`, under two keys: its file name and its title in lower case. Without the second one, the browser title of the page is empty (check `<title>` in `_site`).
 - Text that repeats: the tagline (`_config.yml` and `_data/site_text.yml`), the site `description` and the first paragraph of the home page must keep saying the same thing.
 - A new URL or a moved page: update the links to it and leave a redirect at the old address (see `pages/about-redirect.html`).
 - This file: update it when the structure, a rule or an override changes.

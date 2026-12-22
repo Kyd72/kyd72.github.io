@@ -1,0 +1,8 @@
+# Additions to the theme's en.yml (Jekyll merges the two files).
+# The browser title of a tab is looked up here by its title in lower case:
+# a tab that is missing gets an empty browser title.
+tabs:
+  notes: Notes
+  projects: Projects
+  tools: Tools & PoC
+  tools & poc: Tools & PoC
