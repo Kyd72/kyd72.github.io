@@ -249,5 +249,7 @@ jekyll-archives:
 # version falls back to its English version.
 languages: ["en", "fr"]
 default_lang: "en"
+# Address prefix of each language in sitemap.xml (default language first)
+sitemap_prefixes: ["", "/fr"]
 exclude_from_localization: ["assets", "app.js", "sw.js", "unregister.js", "manifest.json", "robots.txt", "sitemap.xml"]
 parallel_localization: false

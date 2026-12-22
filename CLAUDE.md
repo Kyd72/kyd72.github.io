@@ -19,6 +19,7 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - The home page (`/`) is the About page: `pages/home.md` and `pages/home-fr.md`. The list of posts is at `/articles/` (`articles/index.html`, with `paginate_path` in `_config.yml`). `/about/` only redirects to `/`.
 - `_includes/lang.html`, `_includes/sidebar.html`, `_includes/topbar.html`, `_includes/search-loader.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline, the certifications held under the name (grouped by the `group` of `_data/certifications.yml`) and a language switch: re-copy it when upgrading the theme.
 - Look: the "Terminal" style is the last block of `assets/css/jekyll-theme-chirpy.scss` (colours for light and dark, headings in JetBrains Mono, text in IBM Plex Sans). The fonts are hosted in `assets/fonts/`, with their licences. Check every visual change in both modes.
+- Sitemap: `sitemap.xml` at the root replaces the one of `jekyll-sitemap` and lists every page in both languages (`sitemap_prefixes` in `_config.yml`).
 - Search: `search.json` at the root is built once per language (`/search.json`, `/fr/search.json`) and `_includes/search-loader.html` (copied from the theme) loads the one of the current language. The theme's own `/assets/js/data/search.json` is English only and no longer used.
 
 ## Content rules
