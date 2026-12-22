@@ -11,10 +11,7 @@ en:
   notes_many: notes
   notes_back: All notes
   notes_empty: No note is published in this section yet.
-  notes_other: Other categories
-  notes_tags: Browse by tag
-  post_one: post
-  post_many: posts
+  browse_tags: Browse by tag
   hub_open: Open
   coffee: Buy me a coffee
   tools_back: All sections
@@ -33,10 +30,7 @@ fr:
   notes_many: notes
   notes_back: Toutes les notes
   notes_empty: Aucune note n'est encore publiée dans cette section.
-  notes_other: Autres catégories
-  notes_tags: Parcourir par tag
-  post_one: article
-  post_many: articles
+  browse_tags: Parcourir par tag
   hub_open: Ouvrir
   coffee: Offrez-moi un café
   tools_back: Toutes les sections

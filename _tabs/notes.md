@@ -14,8 +14,6 @@ My working notes, rewritten so that they are useful to someone else: when to use
 
 {% include notes-groups.html %}
 
-{% include notes-other.html %}
-
 ## What these notes are, and are not
 
 - The notes are **methods**: general techniques. The offensive ones are tested on my own lab and on Hack The Box labs.

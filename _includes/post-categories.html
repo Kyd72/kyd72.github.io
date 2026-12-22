@@ -1,0 +1,21 @@
+<!-- Articles page: the first-level categories of the posts, with their number of posts,
+     then a link to the tags for the screens that have no right panel -->
+{% assign t = site.data.site_text[include.lang] | default: site.data.site_text.en %}
+{% assign names = '' | split: '' %}
+{% for post in site.posts %}
+  {% assign name = post.categories[0] %}
+  {% if name %}{% unless names contains name %}{% assign names = names | push: name %}{% endunless %}{% endif %}
+{% endfor %}
+{% assign names = names | sort_natural %}
+{% if names.size > 0 %}
+  <nav class="post-categories px-xl-1" aria-label="{{ site.data.locales[include.lang].tabs.categories }}">
+    <span class="post-categories-label">{{ site.data.locales[include.lang].tabs.categories }}</span>
+    {% for name in names %}
+      <a class="post-category" href="{{ name | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">
+        <i class="far fa-folder-open fa-fw" aria-hidden="true"></i> {{ name }}
+        <span class="tags-count">{{ site.categories[name].size }}</span>
+      </a>
+    {% endfor %}
+    <a class="post-categories-tags" href="{{ '/tags/' | relative_url }}">{{ t.browse_tags }}</a>
+  </nav>
+{% endif %}

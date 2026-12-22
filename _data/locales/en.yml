@@ -2,6 +2,7 @@
 # The browser title of a tab is looked up here by its title in lower case:
 # a tab that is missing gets an empty browser title.
 tabs:
+  articles: Articles
   notes: Notes
   projects: Projects
   tools: Tools & PoC

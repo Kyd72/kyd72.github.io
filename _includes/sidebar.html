@@ -41,7 +41,7 @@
       </li>
       <!-- articles: the list of posts -->
       {% assign articles_prefix = page.url | slice: 0, 10 %}
-      <li class="nav-item{% if articles_prefix == '/articles/' or page.layout == 'post' %}{{ " active" }}{% endif %}">
+      <li class="nav-item{% if articles_prefix == '/articles/' or page.layout == 'post' or page.layout == 'category' %}{{ " active" }}{% endif %}">
         <a href="{{ '/articles/' | relative_url }}" class="nav-link">
           <i class="fa-fw fas fa-newspaper"></i>
           <span>{{ 'Articles' | upcase }}</span>
@@ -50,7 +50,7 @@
       <!-- the real tabs -->
       {% for tab in site.tabs %}
         {% assign tab_prefix = page.url | slice: 0, tab.url.size %}
-        <li class="nav-item{% if tab_prefix == tab.url or tab.url == '/notes/' and page.layout == 'category' %}{{ " active" }}{% endif %}">
+        <li class="nav-item{% if tab_prefix == tab.url %}{{ " active" }}{% endif %}">
           <a href="{{ tab.url | relative_url }}" class="nav-link">
             <i class="fa-fw {{ tab.icon }}"></i>
             {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}

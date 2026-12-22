@@ -985,3 +985,42 @@ ul.tags-list,
   font-size: 0.75em;
   color: var(--text-muted-color);
 }
+
+/* Articles page: categories above the list of posts */
+.post-categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.5rem 0 1rem;
+  font-family: $tm-mono;
+  font-size: 0.8rem;
+
+  .post-categories-label {
+    color: var(--text-muted-color);
+  }
+
+  .post-category {
+    padding: 0.3rem 0.7rem;
+    border: 1px solid var(--tag-border);
+    border-radius: 0.3rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+
+    &:hover {
+      border-color: var(--link-color);
+      text-decoration: none;
+    }
+
+    i {
+      color: var(--link-color);
+    }
+  }
+}
+
+/* the tags menu of the right panel is there from 1200px */
+@media (min-width: 1200px) {
+  .post-categories .post-categories-tags {
+    display: none;
+  }
+}
