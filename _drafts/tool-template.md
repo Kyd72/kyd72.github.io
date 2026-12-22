@@ -3,25 +3,21 @@ lang: en
 layout: page
 title: "<tool-name>"
 description: "<One sentence: what the tool does.>"
-permalink: /tools/<slug>/
+permalink: /tools/custom-tools/<slug>/
 ---
 
 <!--
-Template for a tool page. Copy this file to pages/tools/<slug>.md, fill it in,
-then add the tool to _data/tools.yml (type: tool) so its card appears on the
-Tools & PoC tab.
+Copy this file to pages/tools/custom-tools/<slug>.md and fill it in, then add the item
+to `items` in _data/tools.yml (section: custom-tools) so that its card appears.
+The back link and the GitHub link come from there.
 
-For the French version, copy this file to pages/tools/<slug>-fr.md, set
-`lang: fr`, keep the same `permalink: /tools/<slug>/`, and translate the body.
+French version: copy it to pages/tools/custom-tools/<slug>-fr.md, set `lang: fr`,
+keep the same permalink and translate the title, the description and the body.
 
-Rules (see CLAUDE.md): authorized use only; the code lives on GitHub and the
-page presents it; every OPSEC technique is paired with how to detect and
-mitigate it.
+Rules: see CLAUDE.md.
 -->
 
-[<i class="fas fa-arrow-left fa-xs"></i> All tools](/tools/){: .hub-back }
-
-[<i class="fab fa-github"></i> View on GitHub](https://github.com/Kyd72/<repo>){: .hub-back target="_blank" rel="noopener" }
+{% include tool-header.html section="custom-tools" slug="<slug>" %}
 
 **<tool-name>** <one or two sentences: what it does and the problem it solves.>
 

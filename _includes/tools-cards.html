@@ -1,0 +1,17 @@
+{% comment %} Cards of a list of tools (include.items), used by tools-section.html. {% endcomment %}
+<ul class="topic-grid">
+  {% for item in include.items %}
+    {% assign item_text = item[lang] | default: item.en %}
+    <li>
+      <a class="topic-card hub-card" href="{{ '/tools/' | append: item.section | append: '/' | append: item.slug | append: '/' | relative_url }}">
+        <span class="topic-head">
+          <i class="{{ item.icon }} fa-fw" aria-hidden="true"></i>
+          <span class="topic-title">{{ item_text.title }}</span>
+        </span>
+        <span class="topic-desc">{{ item_text.description }}</span>
+        {% if item_text.status %}<span class="hub-topics">{{ item_text.status }}</span>{% endif %}
+        <span class="hub-more">{{ t.hub_open }} <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>

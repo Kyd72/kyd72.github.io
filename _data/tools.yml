@@ -1,27 +1,86 @@
-# Tools and proof-of-concept exploits, shown as cards on the Tools & PoC tab
-# (_includes/tools-list.html). Each entry has its own page at /tools/<slug>/
-# (pages/tools/<slug>.md and <slug>-fr.md) that presents it and links to its
-# GitHub repository.
+# Tools & PoC tab. Three levels, each with its own page:
+#   /tools/                    entry page, one card per section   (_includes/tools-groups.html)
+#   /tools/<section>/          one card per item of the section   (_includes/tools-section.html)
+#   /tools/<section>/<slug>/   the page of a tool, PoC or GRC resource (_includes/tool-header.html)
 #
-#   slug:   last part of the URL of the tool page
-#   type:   tool  (a custom tool)  |  poc  (a proof of concept for a CVE)
-#   icon:   Font Awesome icon of the card
-#   repo:   full URL of the GitHub repository (optional while private)
-#   en/fr:  title, one-line description and status
+# sections:
+#   slug:    part of the URL; the page is pages/tools/<slug>.md and <slug>-fr.md
+#   icon:    Font Awesome icon
+#   en / fr: title and description
+#   topics:  optional, to group the items (slug, icon, title and description)
 #
-# A group shows "Coming soon" until it has at least one entry.
-# Add a tool: copy _drafts/tool-template.md (or _drafts/poc-template.md) to
-# pages/tools/<slug>.md and <slug>-fr.md, then add its entry below.
+# items (one entry per tool, PoC or resource, newest first):
+#   section: slug of its section
+#   topic:   slug of its topic, required when the section has topics
+#   slug:    last part of the URL; the page is pages/tools/<section>/<slug>.md and <slug>-fr.md
+#   icon:    Font Awesome icon
+#   repo:    URL of the GitHub repository (optional)
+#   en / fr: title, one-line description and status
+#
+# An empty section or topic shows "Coming soon".
 
-# - slug: example-tool
-#   type: tool
-#   icon: fas fa-screwdriver-wrench
-#   repo: https://github.com/Kyd72/example-tool
-#   en:
-#     title: example-tool
-#     description: One sentence on what it does and why it is useful.
-#     status: Released
-#   fr:
-#     title: example-tool
-#     description: Une phrase sur ce qu'il fait et pourquoi il est utile.
-#     status: Publié
+sections:
+  - slug: custom-tools
+    icon: fas fa-screwdriver-wrench
+    en:
+      title: Custom tools
+      description: Small tools for authorized engagements, easy to install, built on what the system already provides (LOLBAS), with how to detect them.
+    fr:
+      title: Outils sur mesure
+      description: De petits outils pour des missions autorisées, simples à installer, qui s'appuient sur ce que le système fournit déjà (LOLBAS), avec la façon de les détecter.
+  - slug: poc
+    icon: fas fa-bug
+    en:
+      title: CVE PoCs
+      description: Proofs of concept for published and fixed CVEs, to understand a vulnerability and test your exposure.
+    fr:
+      title: PoC de CVE
+      description: Des démonstrations pour des CVE publiées et corrigées, pour comprendre une vulnérabilité et tester son exposition.
+  - slug: grc
+    icon: fas fa-scale-balanced
+    en:
+      title: GRC resources
+      description: Frameworks, sector guides and templates to govern security, assess risks and prepare compliance.
+    fr:
+      title: Ressources GRC
+      description: Des frameworks, des guides sectoriels et des modèles pour gouverner la sécurité, analyser les risques et préparer la conformité.
+    topics:
+      - slug: frameworks
+        icon: fas fa-sitemap
+        en:
+          title: Frameworks
+          description: Methods and control sets ready to adapt, with how to apply them step by step.
+        fr:
+          title: Frameworks
+          description: Des méthodes et des jeux de mesures prêts à adapter, avec leur mise en œuvre pas à pas.
+      - slug: sectors
+        icon: fas fa-building-shield
+        en:
+          title: By sector
+          description: What changes in a given field, such as healthcare or AI systems.
+        fr:
+          title: Par domaine
+          description: Ce qui change dans un domaine précis, comme la santé ou les systèmes d'IA.
+      - slug: templates
+        icon: fas fa-list-check
+        en:
+          title: Templates and checklists
+          description: Documents to fill in, such as risk registers, policies and audit checklists.
+        fr:
+          title: Modèles et listes de contrôle
+          description: Des documents à remplir, comme des registres de risques, des politiques et des grilles d'audit.
+
+items: []
+# items:
+#   - section: custom-tools
+#     slug: example-tool
+#     icon: fas fa-terminal
+#     repo: https://github.com/Kyd72/example-tool
+#     en:
+#       title: example-tool
+#       description: One sentence on what it does and why it is useful.
+#       status: Released
+#     fr:
+#       title: example-tool
+#       description: Une phrase sur ce qu'il fait et pourquoi il est utile.
+#       status: Publié

@@ -1,0 +1,33 @@
+{% comment %}
+  Content of a section page of the Tools & PoC tab (pages/tools/). Usage:
+    {% include tools-section.html section="grc" %}
+  One card per item of the section, grouped by topic when the section has topics.
+  The output is put on one line: indented HTML would be read as a code block by Markdown.
+{% endcomment %}
+{% capture section_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% assign section = site.data.tools.sections | where: 'slug', include.section | first %}
+{% assign text = section[lang] | default: section.en %}
+{% assign items = site.data.tools.items | where: 'section', section.slug %}
+<p><a class="hub-back" href="{{ '/tools/' | relative_url }}"><i class="fas fa-arrow-left fa-xs" aria-hidden="true"></i> {{ t.tools_back }}</a></p>
+<p>{{ text.description }}</p>
+{% if items.size == 0 %}
+  <blockquote class="prompt-info"><p>{{ t.tools_empty }}</p></blockquote>
+{% endif %}
+{% if section.topics %}
+  {% for topic in section.topics %}
+    {% assign topic_text = topic[lang] | default: topic.en %}
+    {% assign topic_items = items | where: 'topic', topic.slug %}
+    <h2 id="{{ topic.slug }}" class="notes-group-title">
+      <i class="{{ topic.icon }} fa-fw" aria-hidden="true"></i>{{ topic_text.title }}
+      {% if topic_items.size == 0 %}<span class="topic-status">{{ t.notes_soon }}</span>{% endif %}
+    </h2>
+    <p>{{ topic_text.description }}</p>
+    {% if topic_items.size > 0 %}{% include tools-cards.html items=topic_items %}{% endif %}
+  {% endfor %}
+{% elsif items.size > 0 %}
+  {% include tools-cards.html items=items %}
+{% endif %}
+{% endcapture %}
+<div class="notes-section" markdown="0">{{ section_html | strip_newlines | strip }}</div>

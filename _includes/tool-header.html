@@ -1,0 +1,15 @@
+{% comment %}
+  Top of the page of a tool, PoC or GRC resource. Usage:
+    {% include tool-header.html section="grc" slug="my-resource" %}
+  Link back to the section, then the GitHub link when the item has a repo in _data/tools.yml.
+{% endcomment %}
+{% capture header_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% assign section = site.data.tools.sections | where: 'slug', include.section | first %}
+{% assign text = section[lang] | default: section.en %}
+{% assign item = site.data.tools.items | where: 'section', include.section | where: 'slug', include.slug | first %}
+<p><a class="hub-back" href="{{ '/tools/' | append: section.slug | append: '/' | relative_url }}"><i class="fas fa-arrow-left fa-xs" aria-hidden="true"></i> {{ text.title }}</a></p>
+{% if item.repo %}<p><a href="{{ item.repo }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> {{ t.tools_repo }}</a></p>{% endif %}
+{% endcapture %}
+<div class="tool-header" markdown="0">{{ header_html | strip_newlines | strip }}</div>

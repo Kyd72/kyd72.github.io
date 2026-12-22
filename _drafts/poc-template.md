@@ -3,26 +3,21 @@ lang: en
 layout: page
 title: "CVE-XXXX-XXXXX"
 description: "<One sentence: the product and the class of vulnerability.>"
-permalink: /tools/cve-xxxx-xxxxx/
+permalink: /tools/poc/<slug>/
 ---
 
 <!--
-Template for a CVE proof-of-concept page. Copy this file to
-pages/tools/cve-xxxx-xxxxx.md, fill it in, then add it to _data/tools.yml
-(type: poc) so its card appears on the Tools & PoC tab.
+Copy this file to pages/tools/poc/<slug>.md and fill it in, then add the item
+to `items` in _data/tools.yml (section: poc) so that its card appears.
+The back link and the GitHub link come from there.
 
-For the French version, copy this file to pages/tools/cve-xxxx-xxxxx-fr.md,
-set `lang: fr`, keep the same `permalink`, and translate the body.
+French version: copy it to pages/tools/poc/<slug>-fr.md, set `lang: fr`,
+keep the same permalink and translate the title, the description and the body.
 
-Rules (see CLAUDE.md): only a CVE that is already public and fixed (or
-coordinated with the vendor); always name the affected versions and the fix;
-the PoC is for testing exposure on systems you are allowed to test, never
-aimed at a specific third party.
+Rules: see CLAUDE.md.
 -->
 
-[<i class="fas fa-arrow-left fa-xs"></i> All tools](/tools/){: .hub-back }
-
-[<i class="fab fa-github"></i> View on GitHub](https://github.com/Kyd72/<repo>){: .hub-back target="_blank" rel="noopener" }
+{% include tool-header.html section="poc" slug="<slug>" %}
 
 | CVE | Product | Affected versions | Fixed in |
 | :-- | :------ | :---------------- | :------- |
