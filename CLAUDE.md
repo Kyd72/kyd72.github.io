@@ -34,6 +34,21 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - The career path on the About page comes from `_data/career.yml` (`_includes/career-timeline.html`): one step per position, no dates on past steps, no school or employer names. An employer is described by its kind only (for example "major university hospital in France").
 - The Projects tab (`_tabs/projects.md`, `_tabs/projects-fr.md`) is an entry page too: one card per project of `_data/projects.yml`, each linking to `/projects/<slug>/` (`pages/projects/<slug>.md` and `<slug>-fr.md`).
 
+## With every change
+
+Nothing here is optional: a change is finished only when everything that depends on it is up to date.
+
+- Both languages: every new or changed page, post, tab, data label and interface string gets its English and its French version in the same change.
+- Generated, never edited by hand: `sitemap.xml` (every page whose URL ends with `/`, in both languages), the two `search.json`, the feed, and the category, tag and archive pages. After adding a page, check it is in `_site/sitemap.xml` with its `/fr/` address; a page that must stay out sets `sitemap: false`.
+- New language: add its prefix to `sitemap_prefixes` and its `hreflang` line to `sitemap.xml`.
+- Lists that feed several places: a certification goes in `_data/certifications.yml` (About cards and sidebar) and, if it is a milestone, in `_data/career.yml`; a notes section or topic in `_data/notes.yml` plus its two pages; a project in `_data/projects.yml` plus its two pages.
+- Menu: a new tab needs its `order`, its icon and its French name in `_data/locales/fr.yml`.
+- Text that repeats: the tagline (`_config.yml` and `_data/site_text.yml`), the site `description` and the first paragraph of the home page must keep saying the same thing.
+- A new URL or a moved page: update the links to it and leave a redirect at the old address (see `pages/about-redirect.html`).
+- This file: update it when the structure, a rule or an override changes.
+- Before pushing: `JEKYLL_ENV=production bundle exec jekyll b`, then `bundle exec htmlproofer _site --disable-external`, then look at the changed pages in light and dark, on desktop and phone width.
+- After publishing: check the Actions run. A new post can be submitted in Google Search Console (URL inspection) to be indexed sooner.
+
 ## Workflow
 
 - Work on a branch and open a pull request. Merging to `main` publishes the site.
