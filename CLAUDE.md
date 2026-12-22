@@ -12,6 +12,7 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - English is the default language, served at the root. French is served under `/fr/`.
 - Every page and post exists as two files with the same `permalink` and a different `lang` (`en` or `fr`). A page with no French file falls back to English.
 - Posts: the English file gets its URL from its file name; the French file sets `permalink:` to that same URL.
+- Notes are not articles: a post whose first category is a section of `_data/notes.yml` is marked as a note by `_plugins/notes-hook.rb`. It is left out of the Articles page and its categories, and belongs to Notes in the menu and the breadcrumb.
 - Categories and tags: use the same names (in English) in both language versions of a post. The language switch links each category and tag page to its counterpart, and the build fails if that page does not exist.
 - Tabs: `_tabs/<name>.md` (English) and `_tabs/<name>-fr.md` (French, with `permalink: /<name>/` and a French `title`).
 - Other pages (not in the menu) live in `pages/`, with `layout: page`, the same `permalink` in both languages and a `lang`.

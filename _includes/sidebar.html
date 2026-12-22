@@ -41,7 +41,15 @@
       </li>
       <!-- articles: the list of posts -->
       {% assign articles_prefix = page.url | slice: 0, 10 %}
-      <li class="nav-item{% if articles_prefix == '/articles/' or page.layout == 'post' or page.layout == 'category' %}{{ " active" }}{% endif %}">
+      <!-- a post or a category page belongs to Notes or to Articles (_plugins/notes-hook.rb) -->
+      {% assign post_parent = '' %}
+      {% if page.layout == 'post' %}
+        {% if page.note %}{% assign post_parent = 'notes' %}{% else %}{% assign post_parent = 'articles' %}{% endif %}
+      {% elsif page.layout == 'category' %}
+        {% assign first_post = page.posts | first %}
+        {% if first_post.note %}{% assign post_parent = 'notes' %}{% else %}{% assign post_parent = 'articles' %}{% endif %}
+      {% endif %}
+      <li class="nav-item{% if articles_prefix == '/articles/' or post_parent == 'articles' %}{{ " active" }}{% endif %}">
         <a href="{{ '/articles/' | relative_url }}" class="nav-link">
           <i class="fa-fw fas fa-newspaper"></i>
           <span>{{ 'Articles' | upcase }}</span>
@@ -50,7 +58,7 @@
       <!-- the real tabs -->
       {% for tab in site.tabs %}
         {% assign tab_prefix = page.url | slice: 0, tab.url.size %}
-        <li class="nav-item{% if tab_prefix == tab.url %}{{ " active" }}{% endif %}">
+        <li class="nav-item{% if tab_prefix == tab.url or post_parent == 'notes' and tab.url == '/notes/' %}{{ " active" }}{% endif %}">
           <a href="{{ tab.url | relative_url }}" class="nav-link">
             <i class="fa-fw {{ tab.icon }}"></i>
             {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}

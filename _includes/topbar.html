@@ -29,7 +29,11 @@
 
           {% elsif page.layout == 'category' or page.layout == 'tag' %}
             <span>
-              {% if page.layout == 'category' %}{% assign parent = 'articles' %}{% else %}{% assign parent = item %}{% endif %}
+              {% assign parent = item %}
+              {% if page.layout == 'category' %}
+                {% assign first_post = page.posts | first %}
+                {% if first_post.note %}{% assign parent = 'notes' %}{% else %}{% assign parent = 'articles' %}{% endif %}
+              {% endif %}
               <a href="{{ parent | prepend: '/' | append: '/' | relative_url }}">
                 {{- site.data.locales[include.lang].tabs[parent] | default: page.title -}}
               </a>
