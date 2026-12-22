@@ -15,6 +15,8 @@ Mes notes de travail, réécrites pour servir à quelqu'un d'autre : quand utili
 
 {% include notes-groups.html %}
 
+{% include notes-other.html %}
+
 ## Ce que sont ces notes, et ce qu'elles ne sont pas
 
 - Les notes sont des **méthodes** : des techniques générales. Les techniques offensives sont testées sur mon lab personnel et sur des labs Hack The Box.

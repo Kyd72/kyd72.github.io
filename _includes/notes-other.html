@@ -1,0 +1,43 @@
+{% comment %}
+  Notes tab: the categories of posts that are not a section of _data/notes.yml
+  (it replaces the Categories tab). Each card links to /categories/<name>/.
+  Nothing is shown when every category is a section.
+  The output is put on one line: indented HTML would be read as a code block by Markdown.
+{% endcomment %}
+{% capture other_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% assign section_names = site.data.notes | map: 'category' %}
+{% assign other = '' | split: '' %}
+{% for post in site.posts %}
+  {% assign name = post.categories[0] %}
+  {% if name %}{% unless section_names contains name or other contains name %}{% assign other = other | push: name %}{% endunless %}{% endif %}
+{% endfor %}
+{% assign other = other | sort_natural %}
+{% if other.size > 0 %}
+  <h2 id="other-categories">{{ t.notes_other }}</h2>
+  <ul class="topic-grid">
+    {% for name in other %}
+      {% assign subs = '' | split: '' %}
+      {% for post in site.categories[name] %}
+        {% assign sub = post.categories[1] %}
+        {% if sub %}{% unless subs contains sub %}{% assign subs = subs | push: sub %}{% endunless %}{% endif %}
+      {% endfor %}
+      {% assign count = site.categories[name].size %}
+      <li>
+        <a class="topic-card hub-card" href="{{ name | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">
+          <span class="topic-head">
+            <i class="far fa-folder-open fa-fw" aria-hidden="true"></i>
+            <span class="topic-title">{{ name }}</span>
+            <span class="topic-status">{{ count }} {% if count == 1 %}{{ t.post_one }}{% else %}{{ t.post_many }}{% endif %}</span>
+          </span>
+          {% if subs.size > 0 %}<span class="hub-topics">{{ subs | sort_natural | join: ' · ' }}</span>{% endif %}
+          <span class="hub-more">{{ t.hub_open }} <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
+<p><a href="{{ '/tags/' | relative_url }}">{{ t.notes_tags }}</a></p>
+{% endcapture %}
+<div class="notes-section" markdown="0">{{ other_html | strip_newlines | strip }}</div>

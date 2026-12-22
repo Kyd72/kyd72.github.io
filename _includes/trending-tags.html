@@ -1,0 +1,15 @@
+<!-- Tags menu: replaces the trending tags of the theme, in the right panel
+     (under the search bar) and in the search screen of small screens -->
+{% if site.tags.size > 0 %}
+  <section class="tags-menu">
+    <details>
+      <summary>
+        <i class="fas fa-tags fa-fw" aria-hidden="true"></i>
+        <span>Tags</span>
+        <span class="tags-count">{{ site.tags.size }}</span>
+        <i class="fas fa-angle-down fa-fw tags-arrow" aria-hidden="true"></i>
+      </summary>
+      {% include tags-list.html %}
+    </details>
+  </section>
+{% endif %}

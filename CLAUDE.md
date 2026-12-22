@@ -17,7 +17,8 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 - Other pages (not in the menu) live in `pages/`, with `layout: page`, the same `permalink` in both languages and a `lang`.
 - Interface strings: `_data/locales/fr.yml` (copied from the theme's `fr-FR.yml`), plus `_data/site_text.yml` for the tagline.
 - The home page (`/`) is the About page: `pages/home.md` and `pages/home-fr.md`. The list of posts is at `/articles/` (`articles/index.html`, with `paginate_path` in `_config.yml`). `/about/` only redirects to `/`.
-- `_includes/lang.html`, `_includes/sidebar.html`, `_includes/topbar.html`, `_includes/search-loader.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline, the certifications held under the name (grouped by the `group` of `_data/certifications.yml`) and a language switch: re-copy it when upgrading the theme.
+- No Categories, Tags or Archives tab: `/categories/` redirects to `/notes/` and `/archives/` to `/articles/`. The categories that are not a section of `_data/notes.yml` are listed at the bottom of the Notes tab (`_includes/notes-other.html`). The tags are in a menu under the search bar (`_includes/trending-tags.html`, which replaces the theme's trending tags) and on `/tags/` (`pages/tags.md`, not in the menu).
+- `_includes/lang.html`, `_includes/sidebar.html`, `_includes/topbar.html`, `_includes/search-loader.html`, `_includes/trending-tags.html` and `_includes/metadata-hook.html` override the theme. `sidebar.html` is a copy of the theme file with a localized tagline, the certifications held under the name (grouped by the `group` of `_data/certifications.yml`) and a language switch: re-copy it when upgrading the theme.
 - Look: the "Terminal" style is the last block of `assets/css/jekyll-theme-chirpy.scss` (colours for light and dark, headings in JetBrains Mono, text in IBM Plex Sans). The fonts are hosted in `assets/fonts/`, with their licences. Check every visual change in both modes.
 - Sitemap: `sitemap.xml` at the root replaces the one of `jekyll-sitemap` and lists every page in both languages (`sitemap_prefixes` in `_config.yml`).
 - Search: `search.json` at the root is built once per language (`/search.json`, `/fr/search.json`) and `_includes/search-loader.html` (copied from the theme) loads the one of the current language. The theme's own `/assets/js/data/search.json` is English only and no longer used.
@@ -42,14 +43,14 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 Nothing here is optional: a change is finished only when everything that depends on it is up to date.
 
 - Both languages: every new or changed page, post, tab, data label and interface string gets its English and its French version in the same change.
-- Generated, never edited by hand: `sitemap.xml` (every page whose URL ends with `/`, in both languages), the two `search.json`, the feed, and the category, tag and archive pages. After adding a page, check it is in `_site/sitemap.xml` with its `/fr/` address; a page that must stay out sets `sitemap: false`.
+- Generated, never edited by hand: `sitemap.xml` (every page whose URL ends with `/`, in both languages), the two `search.json`, the feed, and the category and tag pages. After adding a page, check it is in `_site/sitemap.xml` with its `/fr/` address; a page that must stay out sets `sitemap: false`.
 - New language: add its prefix to `sitemap_prefixes` and its `hreflang` line to `sitemap.xml`.
 - Lists that feed several places: a certification goes in `_data/certifications.yml` (About cards and sidebar) and, if it is a milestone, in `_data/career.yml`; a notes section or topic in `_data/notes.yml` plus its two pages; a project in `_data/projects.yml` plus its two pages; a tool, PoC or GRC resource in `_data/tools.yml` plus its two pages.
 - Menu: a new tab needs its `order`, its icon and its name in `_data/locales/en.yml` and `fr.yml`, under two keys: its file name and its title in lower case. Without the second one, the browser title of the page is empty (check `<title>` in `_site`).
 - Text that repeats: the tagline (`_config.yml` and `_data/site_text.yml`), the site `description` and the first paragraph of the home page must keep saying the same thing.
-- A new URL or a moved page: update the links to it and leave a redirect at the old address (see `pages/about-redirect.html`).
+- A new URL or a moved page: update the links to it and leave a redirect at the old address (see `pages/*-redirect.html`).
 - This file: update it when the structure, a rule or an override changes.
-- Before pushing: `JEKYLL_ENV=production bundle exec jekyll b`, then `bundle exec htmlproofer _site --disable-external`, then look at the changed pages in light and dark, on desktop and phone width.
+- Before pushing: `JEKYLL_ENV=production bundle exec jekyll b`, then `LC_ALL=C.UTF-8 bundle exec htmlproofer _site --disable-external` (without a UTF-8 locale it skips the pages and still reports success: check the "Ran on N files" line), then look at the changed pages in light and dark, on desktop and phone width.
 - After publishing: check the Actions run. A new post can be submitted in Google Search Console (URL inspection) to be indexed sooner.
 
 ## Workflow
