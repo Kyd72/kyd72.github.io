@@ -1,0 +1,27 @@
+# Tools and proof-of-concept exploits, shown as cards on the Tools & PoC tab
+# (_includes/tools-list.html). Each entry has its own page at /tools/<slug>/
+# (pages/tools/<slug>.md and <slug>-fr.md) that presents it and links to its
+# GitHub repository.
+#
+#   slug:   last part of the URL of the tool page
+#   type:   tool  (a custom tool)  |  poc  (a proof of concept for a CVE)
+#   icon:   Font Awesome icon of the card
+#   repo:   full URL of the GitHub repository (optional while private)
+#   en/fr:  title, one-line description and status
+#
+# A group shows "Coming soon" until it has at least one entry.
+# Add a tool: copy _drafts/tool-template.md (or _drafts/poc-template.md) to
+# pages/tools/<slug>.md and <slug>-fr.md, then add its entry below.
+
+# - slug: example-tool
+#   type: tool
+#   icon: fas fa-screwdriver-wrench
+#   repo: https://github.com/Kyd72/example-tool
+#   en:
+#     title: example-tool
+#     description: One sentence on what it does and why it is useful.
+#     status: Released
+#   fr:
+#     title: example-tool
+#     description: Une phrase sur ce qu'il fait et pourquoi il est utile.
+#     status: Publié

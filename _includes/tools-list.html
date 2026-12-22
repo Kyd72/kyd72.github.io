@@ -1,0 +1,38 @@
+{% comment %}
+  Entry cards of the Tools & PoC tab, one per entry of _data/tools.yml of the
+  given type (include.type = "tool" or "poc"). Each card links to the tool page
+  (/tools/<slug>/). A group with no entry shows a "Coming soon" card.
+  The output is put on one line: indented HTML would be read as a code block by Markdown.
+{% endcomment %}
+{% capture tools_html %}
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign t = site.data.site_text[lang] | default: site.data.site_text.en %}
+{% if site.data.tools %}{% assign items = site.data.tools | where: 'type', include.type %}{% else %}{% assign items = '' | split: ',' %}{% endif %}
+<ul class="topic-grid">
+  {% if items.size == 0 %}
+    <li class="topic-card topic-pending">
+      <span class="topic-head">
+        <i class="fas fa-hourglass-half fa-fw" aria-hidden="true"></i>
+        <span class="topic-title">{{ t.tools_soon_title }}</span>
+      </span>
+      <span class="topic-desc">{{ t.tools_soon }}</span>
+    </li>
+  {% else %}
+    {% for tool in items %}
+      {% assign text = tool[lang] | default: tool.en %}
+      <li>
+        <a class="topic-card hub-card" href="{{ '/tools/' | append: tool.slug | append: '/' | relative_url }}">
+          <span class="topic-head">
+            <i class="{{ tool.icon }} fa-fw" aria-hidden="true"></i>
+            <span class="topic-title">{{ text.title }}</span>
+          </span>
+          <span class="topic-desc">{{ text.description }}</span>
+          {% if text.status %}<span class="hub-topics">{{ text.status }}</span>{% endif %}
+          <span class="hub-more">{{ t.hub_open }} <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></span>
+        </a>
+      </li>
+    {% endfor %}
+  {% endif %}
+</ul>
+{% endcapture %}
+<div class="tools-list" markdown="0">{{ tools_html | strip_newlines | strip }}</div>
