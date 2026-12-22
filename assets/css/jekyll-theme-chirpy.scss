@@ -847,3 +847,35 @@ article > header > h1::before {
 #post-list .card {
   border-radius: 0.3rem;
 }
+
+/* Sidebar: support link, written like a command */
+#sidebar a.sidebar-coffee {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: stretch;
+  margin: 0.5rem 1.5rem 1rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px dashed var(--link-color);
+  border-radius: 0.3rem;
+  font-family: $tm-mono;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--link-color);
+  text-decoration: none;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+
+  span::before {
+    content: '$ ';
+    opacity: 0.6;
+  }
+
+  &:hover {
+    border-style: solid;
+    background: var(--link-color);
+    color: var(--main-bg);
+  }
+}

@@ -63,6 +63,14 @@
     </ul>
   </nav>
 
+  {% if site.coffee_url %}
+    <!-- support link -->
+    <a class="sidebar-coffee" href="{{ site.coffee_url }}" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-mug-hot fa-fw" aria-hidden="true"></i>
+      <span>{{ site.data.site_text[include.lang].coffee | default: 'Buy me a coffee' }}</span>
+    </a>
+  {% endif %}
+
   <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
     {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
       {%- capture icon_system -%}

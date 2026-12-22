@@ -103,6 +103,9 @@ cdn:
 # the avatar on sidebar, support local or CORS resources
 avatar: /assets/img/avatar.png
 
+# Support link shown at the bottom of the sidebar (leave empty to hide it)
+coffee_url: https://www.buymeacoffee.com/truemd5
+
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
 social_preview_image: /assets/img/social-preview.png
