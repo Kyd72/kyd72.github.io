@@ -15,6 +15,8 @@ The categories decide where the note is listed on the Notes tab (see _data/notes
   [AI Security, Technical Audit]   [AI Security, Governance]
   [OSCP Notes, Enumeration]        [OSCP Notes, Privilege Escalation]
   [OSCP Notes, Active Directory]   [OSCP Notes, Pivoting]
+  [OSCP Notes, Services]           [OSCP Notes, Web]
+  [OSCP Notes, Passwords]          [OSCP Notes, File Transfer]
   [CRTO Notes]                     [COAE Notes]
 For a walkthrough, use _drafts/walkthrough-template.md instead.
 

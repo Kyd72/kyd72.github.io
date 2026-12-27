@@ -1024,3 +1024,9 @@ ul.tags-list,
     display: none;
   }
 }
+
+/* Code: the highlighter marks ".exe" as an error in batch blocks; show it as plain text */
+.highlight .err {
+  color: inherit !important;
+  background-color: transparent !important;
+}

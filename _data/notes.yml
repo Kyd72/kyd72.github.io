@@ -59,6 +59,38 @@
       fr:
         title: Énumération
         description: Trouver ce qui est exposé, des ports et services ouverts au contenu web, aux partages et aux utilisateurs.
+    - category: Services
+      icon: fas fa-server
+      en:
+        title: Services
+        description: "Database, monitoring and administration services: what they reveal and what they allow."
+      fr:
+        title: Services
+        description: "Bases de données, supervision et administration : ce que ces services révèlent et ce qu'ils permettent."
+    - category: Web
+      icon: fas fa-globe
+      en:
+        title: Web
+        description: Finding the application, then testing its inputs, its files and its database.
+      fr:
+        title: Web
+        description: Trouver l'application, puis tester ses entrées, ses fichiers et sa base de données.
+    - category: Passwords
+      icon: fas fa-key
+      en:
+        title: Passwords and hashes
+        description: Finding credentials, cracking them, and knowing what each kind of hash is worth.
+      fr:
+        title: Mots de passe et hashs
+        description: Trouver des identifiants, les casser, et savoir ce que vaut chaque type de hash.
+    - category: File Transfer
+      icon: fas fa-right-left
+      en:
+        title: File transfer
+        description: Moving files in both directions between your machine and a target.
+      fr:
+        title: Transfert de fichiers
+        description: Déplacer des fichiers dans les deux sens entre votre machine et une cible.
     - category: Privilege Escalation
       icon: fas fa-arrow-up-right-dots
       en:
