@@ -7,9 +7,6 @@ order: 1
 
 My working notes, rewritten so that they are useful to someone else: when to use a technique, the commands, how it works and the usual mistakes.
 
-> This section is being prepared. No note is published yet: each section below will fill up as I clean up my notes.
-{: .prompt-info }
-
 ## Sections
 
 {% include notes-groups.html %}

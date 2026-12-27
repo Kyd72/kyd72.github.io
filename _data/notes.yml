@@ -116,6 +116,41 @@
         title: Pivoting
         description: Atteindre les réseaux internes à travers une machine compromise, avec des tunnels et de la redirection de ports.
 
+- category: Cloud Security
+  slug: cloud
+  icon: fas fa-cloud
+  en:
+    title: Cloud
+    description: Testing and auditing AWS, Azure and containers, where the attack surface is identities and settings rather than ports.
+  fr:
+    title: Cloud
+    description: Tester et auditer AWS, Azure et les conteneurs, où la surface d'attaque est faite d'identités et de réglages plutôt que de ports.
+  topics:
+    - category: AWS
+      icon: fab fa-aws
+      en:
+        title: AWS
+        description: Permissions, metadata, storage, secrets, and a review of your own account.
+      fr:
+        title: AWS
+        description: Permissions, métadonnées, stockage, secrets, et revue de son propre compte.
+    - category: Azure
+      icon: fab fa-microsoft
+      en:
+        title: Azure and Entra ID
+        description: The directory and the resources, managed identities, roles, vaults, and a review of your own tenant.
+      fr:
+        title: Azure et Entra ID
+        description: L'annuaire et les ressources, identités managées, rôles, coffres, et revue de son propre tenant.
+    - category: Containers
+      icon: fab fa-docker
+      en:
+        title: Containers
+        description: Docker and Kubernetes, from the container to the host or the cluster.
+      fr:
+        title: Conteneurs
+        description: Docker et Kubernetes, du conteneur à l'hôte ou au cluster.
+
 - category: CRTO Notes
   slug: crto
   icon: fas fa-chess-knight

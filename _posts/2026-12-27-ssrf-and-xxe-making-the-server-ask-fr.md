@@ -49,7 +49,7 @@ Dans les deux cas, la requête part du serveur. Elle traverse le pare-feu de l'i
 |---|---|
 | `127.0.0.1` sur d'autres ports | interfaces d'administration sans mot de passe |
 | adresses internes | machines invisibles de l'extérieur |
-| `169.254.169.254` | métadonnées cloud, parfois des clés temporaires |
+| `169.254.169.254` | métadonnées cloud, parfois des [clés temporaires](/posts/aws-metadata-and-temporary-keys/) |
 | `file:///` | fichiers locaux, si la bibliothèque l'accepte |
 
 Scannez les ports locaux, en filtrant sur le message d'un port fermé :

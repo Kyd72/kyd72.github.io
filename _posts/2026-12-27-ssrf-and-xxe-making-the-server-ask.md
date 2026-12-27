@@ -48,7 +48,7 @@ In both cases, the request comes from the server. It crosses the firewall from t
 |---|---|
 | `127.0.0.1` on other ports | administration interfaces without a password |
 | internal addresses | machines invisible from outside |
-| `169.254.169.254` | cloud metadata, sometimes temporary keys |
+| `169.254.169.254` | cloud metadata, sometimes [temporary keys](/posts/aws-metadata-and-temporary-keys/) |
 | `file:///` | local files, if the library accepts it |
 
 Scan the local ports, filtering on the message of a closed port:
