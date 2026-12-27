@@ -28,6 +28,7 @@ This repository is the personal blog of Francky Accrombessi, published with GitH
 
 - Never publish client names, employer details, exam content (OSCP, CRTO, COAE or any other), course exercise solutions or walkthroughs of course labs.
 - Walkthroughs are published only for machines whose platform allows write-ups (for example, retired Hack The Box machines), never for an active machine. They go in the `Walkthroughs` section, with the platform as second category and tags for the track (`oscp`, `crto`, `coae`, `ai-security`).
+- Notes built from the author's raw notes are rewritten, not pasted: no named machine, no credential or hash from a lab, nothing taken from a paid or registered course (Hack The Box Academy included), generic names and addresses only (`corp.local`, `10.10.10.10`). Each offensive note ends with detection and mitigation.
 - tmd5-0 is a private repository: describe its design, do not paste its code or configuration.
 - State limits honestly. No claim without something to back it.
 - Sections: the Notes tab (categories `AI Security`, `OSCP Notes`, `CRTO Notes`, `COAE Notes`, `Walkthroughs`), `tmd5-0` (category), the Projects tab, the Tools & PoC tab and the About page.
