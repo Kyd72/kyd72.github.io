@@ -151,6 +151,41 @@
         title: Conteneurs
         description: Docker et Kubernetes, du conteneur à l'hôte ou au cluster.
 
+- category: Mobile Security
+  slug: mobile
+  icon: fas fa-mobile-screen
+  en:
+    title: Mobile
+    description: Testing Android and iOS apps, from the file to the API behind it, following the OWASP categories.
+  fr:
+    title: Mobile
+    description: Tester des applications Android et iOS, du fichier à l'API derrière, en suivant les catégories OWASP.
+  topics:
+    - category: Mobile Testing
+      icon: fas fa-list-check
+      en:
+        title: Method and tools
+        description: Where to start, the API behind the app, and the first Frida hooks.
+      fr:
+        title: Méthode et outils
+        description: Par où commencer, l'API derrière l'application, et les premiers hooks Frida.
+    - category: Android
+      icon: fab fa-android
+      en:
+        title: Android
+        description: The APK, the doors open to other apps, WebViews, storage and traffic.
+      fr:
+        title: Android
+        description: L'APK, les portes ouvertes aux autres applications, WebViews, stockage et trafic.
+    - category: iOS
+      icon: fab fa-apple
+      en:
+        title: iOS
+        description: The IPA, the test device, files and the Keychain.
+      fr:
+        title: iOS
+        description: L'IPA, l'appareil de test, les fichiers et le Keychain.
+
 - category: CRTO Notes
   slug: crto
   icon: fas fa-chess-knight

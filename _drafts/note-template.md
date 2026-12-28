@@ -19,6 +19,8 @@ The categories decide where the note is listed on the Notes tab (see _data/notes
   [OSCP Notes, Passwords]          [OSCP Notes, File Transfer]
   [Cloud Security, AWS]            [Cloud Security, Azure]
   [Cloud Security, Containers]
+  [Mobile Security, Mobile Testing] [Mobile Security, Android]
+  [Mobile Security, iOS]
   [CRTO Notes]                     [COAE Notes]
 For a walkthrough, use _drafts/walkthrough-template.md instead.
 
